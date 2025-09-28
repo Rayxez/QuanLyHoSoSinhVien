@@ -98,10 +98,11 @@
             guna2CustomGradientPanel1.FillColor = Color.Blue;
             guna2CustomGradientPanel1.FillColor2 = Color.DarkViolet;
             guna2CustomGradientPanel1.FillColor4 = Color.DarkMagenta;
-            guna2CustomGradientPanel1.Location = new Point(3, 132);
+            guna2CustomGradientPanel1.Location = new Point(2, 106);
+            guna2CustomGradientPanel1.Margin = new Padding(2);
             guna2CustomGradientPanel1.Name = "guna2CustomGradientPanel1";
             guna2CustomGradientPanel1.ShadowDecoration.CustomizableEdges = customizableEdges4;
-            guna2CustomGradientPanel1.Size = new Size(1228, 668);
+            guna2CustomGradientPanel1.Size = new Size(982, 534);
             guna2CustomGradientPanel1.TabIndex = 0;
             // 
             // ThongTinLienHePanel
@@ -121,12 +122,13 @@
             ThongTinLienHePanel.Controls.Add(label22);
             ThongTinLienHePanel.Controls.Add(label23);
             ThongTinLienHePanel.FillColor = Color.White;
-            ThongTinLienHePanel.Location = new Point(623, 238);
+            ThongTinLienHePanel.Location = new Point(498, 190);
+            ThongTinLienHePanel.Margin = new Padding(2);
             ThongTinLienHePanel.Name = "ThongTinLienHePanel";
             ThongTinLienHePanel.Radius = 20;
             ThongTinLienHePanel.ShadowColor = Color.Black;
             ThongTinLienHePanel.ShadowStyle = Guna.UI2.WinForms.Guna2ShadowPanel.ShadowMode.Dropped;
-            ThongTinLienHePanel.Size = new Size(498, 395);
+            ThongTinLienHePanel.Size = new Size(398, 316);
             ThongTinLienHePanel.TabIndex = 3;
             ThongTinLienHePanel.MouseEnter += ThongTinLienHePanel_MouseEnter;
             ThongTinLienHePanel.MouseLeave += ThongTinLienHePanel_MouseLeave;
@@ -135,9 +137,10 @@
             // 
             lblKhoa.AutoSize = true;
             lblKhoa.BackColor = Color.Transparent;
-            lblKhoa.Location = new Point(225, 299);
+            lblKhoa.Location = new Point(180, 239);
+            lblKhoa.Margin = new Padding(2, 0, 2, 0);
             lblKhoa.Name = "lblKhoa";
-            lblKhoa.Size = new Size(51, 25);
+            lblKhoa.Size = new Size(41, 20);
             lblKhoa.TabIndex = 23;
             lblKhoa.Text = "khoa";
             // 
@@ -145,9 +148,10 @@
             // 
             label26.AutoSize = true;
             label26.BackColor = Color.Transparent;
-            label26.Location = new Point(66, 299);
+            label26.Location = new Point(53, 239);
+            label26.Margin = new Padding(2, 0, 2, 0);
             label26.Name = "label26";
-            label26.Size = new Size(56, 25);
+            label26.Size = new Size(46, 20);
             label26.TabIndex = 22;
             label26.Text = "Khoa:";
             // 
@@ -155,9 +159,10 @@
             // 
             lblNganh.AutoSize = true;
             lblNganh.BackColor = Color.Transparent;
-            lblNganh.Location = new Point(225, 258);
+            lblNganh.Location = new Point(180, 206);
+            lblNganh.Margin = new Padding(2, 0, 2, 0);
             lblNganh.Name = "lblNganh";
-            lblNganh.Size = new Size(62, 25);
+            lblNganh.Size = new Size(50, 20);
             lblNganh.TabIndex = 21;
             lblNganh.Text = "nganh";
             // 
@@ -165,9 +170,10 @@
             // 
             label11.AutoSize = true;
             label11.BackColor = Color.Transparent;
-            label11.Location = new Point(65, 258);
+            label11.Location = new Point(52, 206);
+            label11.Margin = new Padding(2, 0, 2, 0);
             label11.Name = "label11";
-            label11.Size = new Size(69, 25);
+            label11.Size = new Size(56, 20);
             label11.TabIndex = 20;
             label11.Text = "Ngành:";
             // 
@@ -175,9 +181,10 @@
             // 
             lblLop.AutoSize = true;
             lblLop.BackColor = Color.Transparent;
-            lblLop.Location = new Point(225, 212);
+            lblLop.Location = new Point(180, 170);
+            lblLop.Margin = new Padding(2, 0, 2, 0);
             lblLop.Name = "lblLop";
-            lblLop.Size = new Size(38, 25);
+            lblLop.Size = new Size(31, 20);
             lblLop.TabIndex = 19;
             lblLop.Text = "lop";
             // 
@@ -185,9 +192,10 @@
             // 
             label9.AutoSize = true;
             label9.BackColor = Color.Transparent;
-            label9.Location = new Point(66, 212);
+            label9.Location = new Point(53, 170);
+            label9.Margin = new Padding(2, 0, 2, 0);
             label9.Name = "label9";
-            label9.Size = new Size(46, 25);
+            label9.Size = new Size(37, 20);
             label9.TabIndex = 18;
             label9.Text = "Lớp:";
             // 
@@ -195,9 +203,10 @@
             // 
             lblNoiSinh.AutoSize = true;
             lblNoiSinh.BackColor = Color.Transparent;
-            lblNoiSinh.Location = new Point(228, 177);
+            lblNoiSinh.Location = new Point(182, 142);
+            lblNoiSinh.Margin = new Padding(2, 0, 2, 0);
             lblNoiSinh.Name = "lblNoiSinh";
-            lblNoiSinh.Size = new Size(74, 25);
+            lblNoiSinh.Size = new Size(61, 20);
             lblNoiSinh.TabIndex = 17;
             lblNoiSinh.Text = "NoiSinh";
             // 
@@ -205,9 +214,10 @@
             // 
             label18.AutoSize = true;
             label18.BackColor = Color.Transparent;
-            label18.Location = new Point(66, 177);
+            label18.Location = new Point(53, 142);
+            label18.Margin = new Padding(2, 0, 2, 0);
             label18.Name = "label18";
-            label18.Size = new Size(81, 25);
+            label18.Size = new Size(66, 20);
             label18.TabIndex = 16;
             label18.Text = "Nơi sinh:";
             // 
@@ -215,9 +225,10 @@
             // 
             lblEmail.AutoSize = true;
             lblEmail.BackColor = Color.Transparent;
-            lblEmail.Location = new Point(228, 131);
+            lblEmail.Location = new Point(182, 105);
+            lblEmail.Margin = new Padding(2, 0, 2, 0);
             lblEmail.Name = "lblEmail";
-            lblEmail.Size = new Size(54, 25);
+            lblEmail.Size = new Size(46, 20);
             lblEmail.TabIndex = 15;
             lblEmail.Text = "email";
             // 
@@ -225,9 +236,10 @@
             // 
             label20.AutoSize = true;
             label20.BackColor = Color.Transparent;
-            label20.Location = new Point(65, 131);
+            label20.Location = new Point(52, 105);
+            label20.Margin = new Padding(2, 0, 2, 0);
             label20.Name = "label20";
-            label20.Size = new Size(58, 25);
+            label20.Size = new Size(49, 20);
             label20.TabIndex = 14;
             label20.Text = "Email:";
             // 
@@ -235,9 +247,10 @@
             // 
             lblSdt.AutoSize = true;
             lblSdt.BackColor = Color.Transparent;
-            lblSdt.Location = new Point(228, 88);
+            lblSdt.Location = new Point(182, 70);
+            lblSdt.Margin = new Padding(2, 0, 2, 0);
             lblSdt.Name = "lblSdt";
-            lblSdt.Size = new Size(37, 25);
+            lblSdt.Size = new Size(29, 20);
             lblSdt.TabIndex = 13;
             lblSdt.Text = "sdt";
             // 
@@ -246,9 +259,10 @@
             label22.AutoSize = true;
             label22.BackColor = Color.Transparent;
             label22.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label22.Location = new Point(90, 16);
+            label22.Location = new Point(72, 13);
+            label22.Margin = new Padding(2, 0, 2, 0);
             label22.Name = "label22";
-            label22.Size = new Size(208, 32);
+            label22.Size = new Size(174, 28);
             label22.TabIndex = 11;
             label22.Text = "Thông tin liên hệ";
             // 
@@ -256,9 +270,10 @@
             // 
             label23.AutoSize = true;
             label23.BackColor = Color.Transparent;
-            label23.Location = new Point(65, 88);
+            label23.Location = new Point(52, 70);
+            label23.Margin = new Padding(2, 0, 2, 0);
             label23.Name = "label23";
-            label23.Size = new Size(61, 25);
+            label23.Size = new Size(49, 20);
             label23.TabIndex = 12;
             label23.Text = "Số Đt:";
             // 
@@ -283,12 +298,13 @@
             ThongTinCaNhanPanel.Controls.Add(label2);
             ThongTinCaNhanPanel.Controls.Add(label3);
             ThongTinCaNhanPanel.FillColor = Color.White;
-            ThongTinCaNhanPanel.Location = new Point(81, 238);
+            ThongTinCaNhanPanel.Location = new Point(65, 190);
+            ThongTinCaNhanPanel.Margin = new Padding(2);
             ThongTinCaNhanPanel.Name = "ThongTinCaNhanPanel";
             ThongTinCaNhanPanel.Radius = 20;
             ThongTinCaNhanPanel.ShadowColor = Color.Black;
             ThongTinCaNhanPanel.ShadowStyle = Guna.UI2.WinForms.Guna2ShadowPanel.ShadowMode.Dropped;
-            ThongTinCaNhanPanel.Size = new Size(469, 395);
+            ThongTinCaNhanPanel.Size = new Size(375, 316);
             ThongTinCaNhanPanel.TabIndex = 2;
             ThongTinCaNhanPanel.MouseEnter += ThongTinCaNhanPanel_MouseEnter;
             ThongTinCaNhanPanel.MouseLeave += ThongTinCaNhanPanel_MouseLeave;
@@ -297,9 +313,10 @@
             // 
             lblTrangThai.AutoSize = true;
             lblTrangThai.BackColor = Color.Transparent;
-            lblTrangThai.Location = new Point(213, 347);
+            lblTrangThai.Location = new Point(170, 278);
+            lblTrangThai.Margin = new Padding(2, 0, 2, 0);
             lblTrangThai.Name = "lblTrangThai";
-            lblTrangThai.Size = new Size(62, 25);
+            lblTrangThai.Size = new Size(50, 20);
             lblTrangThai.TabIndex = 27;
             lblTrangThai.Text = "CCCD:";
             // 
@@ -307,9 +324,10 @@
             // 
             trangthai.AutoSize = true;
             trangthai.BackColor = Color.Transparent;
-            trangthai.Location = new Point(57, 347);
+            trangthai.Location = new Point(46, 278);
+            trangthai.Margin = new Padding(2, 0, 2, 0);
             trangthai.Name = "trangthai";
-            trangthai.Size = new Size(93, 25);
+            trangthai.Size = new Size(78, 20);
             trangthai.TabIndex = 26;
             trangthai.Text = "Trạng thái:";
             // 
@@ -317,9 +335,10 @@
             // 
             lblCCCD.AutoSize = true;
             lblCCCD.BackColor = Color.Transparent;
-            lblCCCD.Location = new Point(213, 311);
+            lblCCCD.Location = new Point(170, 249);
+            lblCCCD.Margin = new Padding(2, 0, 2, 0);
             lblCCCD.Name = "lblCCCD";
-            lblCCCD.Size = new Size(111, 25);
+            lblCCCD.Size = new Size(91, 20);
             lblCCCD.TabIndex = 25;
             lblCCCD.Text = "ma sinh vien";
             // 
@@ -327,9 +346,10 @@
             // 
             label30.AutoSize = true;
             label30.BackColor = Color.Transparent;
-            label30.Location = new Point(51, 311);
+            label30.Location = new Point(41, 249);
+            label30.Margin = new Padding(2, 0, 2, 0);
             label30.Name = "label30";
-            label30.Size = new Size(62, 25);
+            label30.Size = new Size(50, 20);
             label30.TabIndex = 24;
             label30.Text = "CCCD:";
             // 
@@ -337,9 +357,10 @@
             // 
             lblTonGiao.AutoSize = true;
             lblTonGiao.BackColor = Color.Transparent;
-            lblTonGiao.Location = new Point(213, 275);
+            lblTonGiao.Location = new Point(170, 220);
+            lblTonGiao.Margin = new Padding(2, 0, 2, 0);
             lblTonGiao.Name = "lblTonGiao";
-            lblTonGiao.Size = new Size(79, 25);
+            lblTonGiao.Size = new Size(65, 20);
             lblTonGiao.TabIndex = 23;
             lblTonGiao.Text = "ton giao";
             // 
@@ -347,9 +368,10 @@
             // 
             label28.AutoSize = true;
             label28.BackColor = Color.Transparent;
-            label28.Location = new Point(51, 275);
+            label28.Location = new Point(41, 220);
+            label28.Margin = new Padding(2, 0, 2, 0);
             label28.Name = "label28";
-            label28.Size = new Size(84, 25);
+            label28.Size = new Size(70, 20);
             label28.TabIndex = 22;
             label28.Text = "Tôn giáo:";
             // 
@@ -357,9 +379,10 @@
             // 
             lblDanToc.AutoSize = true;
             lblDanToc.BackColor = Color.Transparent;
-            lblDanToc.Location = new Point(213, 241);
+            lblDanToc.Location = new Point(170, 193);
+            lblDanToc.Margin = new Padding(2, 0, 2, 0);
             lblDanToc.Name = "lblDanToc";
-            lblDanToc.Size = new Size(72, 25);
+            lblDanToc.Size = new Size(59, 20);
             lblDanToc.TabIndex = 21;
             lblDanToc.Text = "dan toc";
             // 
@@ -367,9 +390,10 @@
             // 
             label14.AutoSize = true;
             label14.BackColor = Color.Transparent;
-            label14.Location = new Point(51, 241);
+            label14.Location = new Point(41, 193);
+            label14.Margin = new Padding(2, 0, 2, 0);
             label14.Name = "label14";
-            label14.Size = new Size(78, 25);
+            label14.Size = new Size(64, 20);
             label14.TabIndex = 20;
             label14.Text = "Dân tộc:";
             // 
@@ -377,9 +401,10 @@
             // 
             lblDiaChi.AutoSize = true;
             lblDiaChi.BackColor = Color.Transparent;
-            lblDiaChi.Location = new Point(212, 202);
+            lblDiaChi.Location = new Point(170, 162);
+            lblDiaChi.Margin = new Padding(2, 0, 2, 0);
             lblDiaChi.Name = "lblDiaChi";
-            lblDiaChi.Size = new Size(63, 25);
+            lblDiaChi.Size = new Size(53, 20);
             lblDiaChi.TabIndex = 19;
             lblDiaChi.Text = "dia chi";
             // 
@@ -387,9 +412,10 @@
             // 
             lblGioiTinh.AutoSize = true;
             lblGioiTinh.BackColor = Color.Transparent;
-            lblGioiTinh.Location = new Point(210, 160);
+            lblGioiTinh.Location = new Point(168, 128);
+            lblGioiTinh.Margin = new Padding(2, 0, 2, 0);
             lblGioiTinh.Name = "lblGioiTinh";
-            lblGioiTinh.Size = new Size(76, 25);
+            lblGioiTinh.Size = new Size(64, 20);
             lblGioiTinh.TabIndex = 6;
             lblGioiTinh.Text = "GioiTinh";
             // 
@@ -397,9 +423,10 @@
             // 
             label16.AutoSize = true;
             label16.BackColor = Color.Transparent;
-            label16.Location = new Point(50, 202);
+            label16.Location = new Point(40, 162);
+            label16.Margin = new Padding(2, 0, 2, 0);
             label16.Name = "label16";
-            label16.Size = new Size(69, 25);
+            label16.Size = new Size(58, 20);
             label16.TabIndex = 18;
             label16.Text = "Địa chỉ:";
             // 
@@ -407,9 +434,10 @@
             // 
             label7.AutoSize = true;
             label7.BackColor = Color.Transparent;
-            label7.Location = new Point(51, 160);
+            label7.Location = new Point(41, 128);
+            label7.Margin = new Padding(2, 0, 2, 0);
             label7.Name = "label7";
-            label7.Size = new Size(82, 25);
+            label7.Size = new Size(68, 20);
             label7.TabIndex = 5;
             label7.Text = "Giới tính:";
             // 
@@ -417,9 +445,10 @@
             // 
             lblNgaySinh.AutoSize = true;
             lblNgaySinh.BackColor = Color.Transparent;
-            lblNgaySinh.Location = new Point(210, 114);
+            lblNgaySinh.Location = new Point(168, 91);
+            lblNgaySinh.Margin = new Padding(2, 0, 2, 0);
             lblNgaySinh.Name = "lblNgaySinh";
-            lblNgaySinh.Size = new Size(93, 25);
+            lblNgaySinh.Size = new Size(76, 20);
             lblNgaySinh.TabIndex = 4;
             lblNgaySinh.Text = "Ngày Sinh";
             // 
@@ -427,9 +456,10 @@
             // 
             label5.AutoSize = true;
             label5.BackColor = Color.Transparent;
-            label5.Location = new Point(50, 114);
+            label5.Location = new Point(40, 91);
+            label5.Margin = new Padding(2, 0, 2, 0);
             label5.Name = "label5";
-            label5.Size = new Size(95, 25);
+            label5.Size = new Size(77, 20);
             label5.TabIndex = 3;
             label5.Text = "Ngày sinh:";
             // 
@@ -437,9 +467,10 @@
             // 
             lblMaSv.AutoSize = true;
             lblMaSv.BackColor = Color.Transparent;
-            lblMaSv.Location = new Point(210, 71);
+            lblMaSv.Location = new Point(168, 57);
+            lblMaSv.Margin = new Padding(2, 0, 2, 0);
             lblMaSv.Name = "lblMaSv";
-            lblMaSv.Size = new Size(115, 25);
+            lblMaSv.Size = new Size(94, 20);
             lblMaSv.TabIndex = 2;
             lblMaSv.Text = "Mã sinh viên:";
             // 
@@ -448,9 +479,10 @@
             label2.AutoSize = true;
             label2.BackColor = Color.Transparent;
             label2.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label2.Location = new Point(91, 16);
+            label2.Location = new Point(73, 13);
+            label2.Margin = new Padding(2, 0, 2, 0);
             label2.Name = "label2";
-            label2.Size = new Size(221, 32);
+            label2.Size = new Size(184, 28);
             label2.TabIndex = 0;
             label2.Text = "Thông tin cá nhân";
             // 
@@ -458,9 +490,10 @@
             // 
             label3.AutoSize = true;
             label3.BackColor = Color.Transparent;
-            label3.Location = new Point(50, 71);
+            label3.Location = new Point(40, 57);
+            label3.Margin = new Padding(2, 0, 2, 0);
             label3.Name = "label3";
-            label3.Size = new Size(115, 25);
+            label3.Size = new Size(94, 20);
             label3.TabIndex = 1;
             label3.Text = "Mã sinh viên:";
             // 
@@ -473,10 +506,11 @@
             guna2CustomGradientPanel3.Controls.Add(lblstudentNameAtBanner);
             guna2CustomGradientPanel3.Controls.Add(guna2HtmlLabel1);
             guna2CustomGradientPanel3.CustomizableEdges = customizableEdges1;
-            guna2CustomGradientPanel3.Location = new Point(81, 43);
+            guna2CustomGradientPanel3.Location = new Point(65, 34);
+            guna2CustomGradientPanel3.Margin = new Padding(2);
             guna2CustomGradientPanel3.Name = "guna2CustomGradientPanel3";
             guna2CustomGradientPanel3.ShadowDecoration.CustomizableEdges = customizableEdges2;
-            guna2CustomGradientPanel3.Size = new Size(1040, 166);
+            guna2CustomGradientPanel3.Size = new Size(832, 133);
             guna2CustomGradientPanel3.TabIndex = 0;
             // 
             // label1
@@ -484,9 +518,10 @@
             label1.AutoSize = true;
             label1.BackColor = Color.Transparent;
             label1.Font = new Font("Segoe UI", 11F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            label1.Location = new Point(22, 113);
+            label1.Location = new Point(18, 90);
+            label1.Margin = new Padding(2, 0, 2, 0);
             label1.Name = "label1";
-            label1.Size = new Size(476, 30);
+            label1.Size = new Size(418, 25);
             label1.TabIndex = 2;
             label1.Text = "Chào mừng bạn đến với trang thông tin cá nhân";
             // 
@@ -494,9 +529,10 @@
             // 
             lblstudentNameAtBanner.AutoSize = false;
             lblstudentNameAtBanner.BackColor = Color.Transparent;
-            lblstudentNameAtBanner.Location = new Point(241, 3);
+            lblstudentNameAtBanner.Location = new Point(192, 0);
+            lblstudentNameAtBanner.Margin = new Padding(2);
             lblstudentNameAtBanner.Name = "lblstudentNameAtBanner";
-            lblstudentNameAtBanner.Size = new Size(633, 84);
+            lblstudentNameAtBanner.Size = new Size(506, 69);
             lblstudentNameAtBanner.TabIndex = 1;
             lblstudentNameAtBanner.Text = "<h1 style = \"color : #4B0082\">STUDENT NAME</h1>";
             // 
@@ -504,9 +540,10 @@
             // 
             guna2HtmlLabel1.AutoSize = false;
             guna2HtmlLabel1.BackColor = Color.Transparent;
-            guna2HtmlLabel1.Location = new Point(22, 3);
+            guna2HtmlLabel1.Location = new Point(18, 0);
+            guna2HtmlLabel1.Margin = new Padding(2);
             guna2HtmlLabel1.Name = "guna2HtmlLabel1";
-            guna2HtmlLabel1.Size = new Size(213, 84);
+            guna2HtmlLabel1.Size = new Size(170, 69);
             guna2HtmlLabel1.TabIndex = 0;
             guna2HtmlLabel1.Text = "<h1 style = \"color : #4B0082\">XIN CHÀO, </h1>";
             // 
@@ -521,19 +558,21 @@
             guna2CustomGradientPanel2.CustomizableEdges = customizableEdges9;
             guna2CustomGradientPanel2.FillColor = Color.Moccasin;
             guna2CustomGradientPanel2.FillColor4 = Color.MediumSpringGreen;
-            guna2CustomGradientPanel2.Location = new Point(3, 3);
+            guna2CustomGradientPanel2.Location = new Point(2, 2);
+            guna2CustomGradientPanel2.Margin = new Padding(2);
             guna2CustomGradientPanel2.Name = "guna2CustomGradientPanel2";
             guna2CustomGradientPanel2.ShadowDecoration.CustomizableEdges = customizableEdges10;
-            guna2CustomGradientPanel2.Size = new Size(1228, 126);
+            guna2CustomGradientPanel2.Size = new Size(982, 101);
             guna2CustomGradientPanel2.TabIndex = 1;
             // 
             // comboBox1
             // 
             comboBox1.FormattingEnabled = true;
             comboBox1.Items.AddRange(new object[] { "Đổi mật khẩu" });
-            comboBox1.Location = new Point(814, 84);
+            comboBox1.Location = new Point(575, 67);
+            comboBox1.Margin = new Padding(2);
             comboBox1.Name = "comboBox1";
-            comboBox1.Size = new Size(23, 33);
+            comboBox1.Size = new Size(102, 28);
             comboBox1.TabIndex = 6;
             comboBox1.SelectedIndexChanged += comboBox1_SelectedIndexChanged;
             // 
@@ -549,10 +588,11 @@
             btnLogout.FillColor = Color.Red;
             btnLogout.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btnLogout.ForeColor = Color.White;
-            btnLogout.Location = new Point(1029, 37);
+            btnLogout.Location = new Point(823, 30);
+            btnLogout.Margin = new Padding(2);
             btnLogout.Name = "btnLogout";
             btnLogout.ShadowDecoration.CustomizableEdges = customizableEdges6;
-            btnLogout.Size = new Size(157, 68);
+            btnLogout.Size = new Size(126, 54);
             btnLogout.TabIndex = 5;
             btnLogout.Text = "Đăng xuất";
             btnLogout.Click += btnLogout_Click;
@@ -562,9 +602,10 @@
             lblmsvAtHeader.AutoSize = true;
             lblmsvAtHeader.BackColor = Color.Transparent;
             lblmsvAtHeader.Font = new Font("Segoe UI", 11F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            lblmsvAtHeader.Location = new Point(843, 75);
+            lblmsvAtHeader.Location = new Point(681, 67);
+            lblmsvAtHeader.Margin = new Padding(2, 0, 2, 0);
             lblmsvAtHeader.Name = "lblmsvAtHeader";
-            lblmsvAtHeader.Size = new Size(134, 30);
+            lblmsvAtHeader.Size = new Size(119, 25);
             lblmsvAtHeader.TabIndex = 4;
             lblmsvAtHeader.Text = "Mã sinh viên";
             // 
@@ -572,9 +613,10 @@
             // 
             lblstudentNameAtheader.AutoSize = false;
             lblstudentNameAtheader.BackColor = Color.Transparent;
-            lblstudentNameAtheader.Location = new Point(843, 9);
+            lblstudentNameAtheader.Location = new Point(674, 7);
+            lblstudentNameAtheader.Margin = new Padding(2);
             lblstudentNameAtheader.Name = "lblstudentNameAtheader";
-            lblstudentNameAtheader.Size = new Size(213, 63);
+            lblstudentNameAtheader.Size = new Size(170, 50);
             lblstudentNameAtheader.TabIndex = 3;
             lblstudentNameAtheader.Text = "<h3 style = \"color : #4B0082\">Student name</h3>";
             // 
@@ -586,27 +628,29 @@
             guna2CustomGradientPanel4.CustomizableEdges = customizableEdges7;
             guna2CustomGradientPanel4.FillColor = Color.DimGray;
             guna2CustomGradientPanel4.FillColor4 = Color.DimGray;
-            guna2CustomGradientPanel4.Location = new Point(679, 3);
+            guna2CustomGradientPanel4.Location = new Point(469, 7);
+            guna2CustomGradientPanel4.Margin = new Padding(2);
             guna2CustomGradientPanel4.Name = "guna2CustomGradientPanel4";
             guna2CustomGradientPanel4.ShadowDecoration.CustomizableEdges = customizableEdges8;
-            guna2CustomGradientPanel4.Size = new Size(128, 114);
+            guna2CustomGradientPanel4.Size = new Size(102, 91);
             guna2CustomGradientPanel4.TabIndex = 2;
             // 
             // guna2HtmlLabel3
             // 
             guna2HtmlLabel3.AutoSize = false;
             guna2HtmlLabel3.BackColor = Color.Transparent;
-            guna2HtmlLabel3.Location = new Point(52, 9);
+            guna2HtmlLabel3.Location = new Point(42, 7);
+            guna2HtmlLabel3.Margin = new Padding(2);
             guna2HtmlLabel3.Name = "guna2HtmlLabel3";
-            guna2HtmlLabel3.Size = new Size(213, 84);
+            guna2HtmlLabel3.Size = new Size(170, 67);
             guna2HtmlLabel3.TabIndex = 1;
             guna2HtmlLabel3.Text = "<h2 style = \"color : #4B0082\">Student</h2>";
             // 
             // MenuStudent
             // 
-            AutoScaleDimensions = new SizeF(10F, 25F);
+            AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(1229, 796);
+            ClientSize = new Size(983, 637);
             Controls.Add(guna2CustomGradientPanel2);
             Controls.Add(guna2CustomGradientPanel1);
             Margin = new Padding(2);

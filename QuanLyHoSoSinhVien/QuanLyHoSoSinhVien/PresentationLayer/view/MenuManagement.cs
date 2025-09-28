@@ -477,6 +477,7 @@ namespace QuanLyHoSoSinhVien.view
             {
                 lblToTalSinhVienDangHoc.Text = studentController.totalStudentDangHoc().ToString();
                 lblTotalSinVienTamVang.Text = studentController.totalStudentTamVang().ToString();
+                totalSVinBaoCao.Text = studentController.totalStudent().ToString();
                 LoadChartThongKe(studentController.totalStudentDangHoc(), studentController.totalStudentTamVang());
             }
             if (tcMenuManager.SelectedTab == tpQuanLiTaiKhoan)
@@ -1625,6 +1626,11 @@ namespace QuanLyHoSoSinhVien.view
         {
             cbxFieldSearchLop.Text = "-- Lựa chọn --";
             cbxTimKiemForLop.Text = "";
+        }
+
+        private void label24_Click(object sender, EventArgs e)
+        {
+
         }
     }
 }

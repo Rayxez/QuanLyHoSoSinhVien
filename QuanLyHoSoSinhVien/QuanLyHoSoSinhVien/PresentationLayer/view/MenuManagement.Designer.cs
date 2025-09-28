@@ -1,4 +1,6 @@
-﻿namespace QuanLyHoSoSinhVien.view
+﻿using Guna.UI2.WinForms.Suite;
+
+namespace QuanLyHoSoSinhVien.view
 {
     partial class MenuManagement
     {
@@ -28,95 +30,111 @@
         /// </summary>
         private void InitializeComponent()
         {
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges3 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges4 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges1 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges2 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            DataGridViewCellStyle dataGridViewCellStyle1 = new DataGridViewCellStyle();
-            DataGridViewCellStyle dataGridViewCellStyle2 = new DataGridViewCellStyle();
-            DataGridViewCellStyle dataGridViewCellStyle3 = new DataGridViewCellStyle();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges5 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges6 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges13 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges14 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges7 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges8 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges9 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges10 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges11 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges12 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges29 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges15 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges16 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges17 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges18 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges19 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges20 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges21 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges22 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges23 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges24 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges25 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges26 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges27 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges28 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            DataGridViewCellStyle dataGridViewCellStyle4 = new DataGridViewCellStyle();
-            DataGridViewCellStyle dataGridViewCellStyle5 = new DataGridViewCellStyle();
-            DataGridViewCellStyle dataGridViewCellStyle6 = new DataGridViewCellStyle();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges31 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges32 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges30 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            DataGridViewCellStyle dataGridViewCellStyle7 = new DataGridViewCellStyle();
-            DataGridViewCellStyle dataGridViewCellStyle8 = new DataGridViewCellStyle();
-            DataGridViewCellStyle dataGridViewCellStyle9 = new DataGridViewCellStyle();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges37 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges38 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges33 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges34 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges35 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges36 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges43 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges44 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges39 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges40 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges41 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges42 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            DataGridViewCellStyle dataGridViewCellStyle10 = new DataGridViewCellStyle();
-            DataGridViewCellStyle dataGridViewCellStyle11 = new DataGridViewCellStyle();
-            DataGridViewCellStyle dataGridViewCellStyle12 = new DataGridViewCellStyle();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges49 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges50 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges45 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges46 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges47 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges48 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges55 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges56 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges51 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges52 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges53 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges54 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            DataGridViewCellStyle dataGridViewCellStyle13 = new DataGridViewCellStyle();
-            DataGridViewCellStyle dataGridViewCellStyle14 = new DataGridViewCellStyle();
-            DataGridViewCellStyle dataGridViewCellStyle15 = new DataGridViewCellStyle();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges57 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges58 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            System.Windows.Forms.DataVisualization.Charting.ChartArea chartArea1 = new System.Windows.Forms.DataVisualization.Charting.ChartArea();
-            System.Windows.Forms.DataVisualization.Charting.Legend legend1 = new System.Windows.Forms.DataVisualization.Charting.Legend();
-            System.Windows.Forms.DataVisualization.Charting.Series series1 = new System.Windows.Forms.DataVisualization.Charting.Series();
-            System.Windows.Forms.DataVisualization.Charting.DataPoint dataPoint1 = new System.Windows.Forms.DataVisualization.Charting.DataPoint(0D, 550D);
-            System.Windows.Forms.DataVisualization.Charting.DataPoint dataPoint2 = new System.Windows.Forms.DataVisualization.Charting.DataPoint(0D, 200D);
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges59 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            DataGridViewCellStyle dataGridViewCellStyle16 = new DataGridViewCellStyle();
-            DataGridViewCellStyle dataGridViewCellStyle17 = new DataGridViewCellStyle();
-            DataGridViewCellStyle dataGridViewCellStyle18 = new DataGridViewCellStyle();
-            DataGridViewCellStyle dataGridViewCellStyle19 = new DataGridViewCellStyle();
-            DataGridViewCellStyle dataGridViewCellStyle20 = new DataGridViewCellStyle();
-            DataGridViewCellStyle dataGridViewCellStyle21 = new DataGridViewCellStyle();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges60 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges61 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges62 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges63 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
+            CustomizableEdges customizableEdges82 = new CustomizableEdges();
+            CustomizableEdges customizableEdges83 = new CustomizableEdges();
+            CustomizableEdges customizableEdges80 = new CustomizableEdges();
+            CustomizableEdges customizableEdges81 = new CustomizableEdges();
+            DataGridViewCellStyle dataGridViewCellStyle22 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle23 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle24 = new DataGridViewCellStyle();
+            CustomizableEdges customizableEdges84 = new CustomizableEdges();
+            CustomizableEdges customizableEdges85 = new CustomizableEdges();
+            CustomizableEdges customizableEdges92 = new CustomizableEdges();
+            CustomizableEdges customizableEdges93 = new CustomizableEdges();
+            CustomizableEdges customizableEdges86 = new CustomizableEdges();
+            CustomizableEdges customizableEdges87 = new CustomizableEdges();
+            CustomizableEdges customizableEdges88 = new CustomizableEdges();
+            CustomizableEdges customizableEdges89 = new CustomizableEdges();
+            CustomizableEdges customizableEdges90 = new CustomizableEdges();
+            CustomizableEdges customizableEdges91 = new CustomizableEdges();
+            CustomizableEdges customizableEdges108 = new CustomizableEdges();
+            CustomizableEdges customizableEdges94 = new CustomizableEdges();
+            CustomizableEdges customizableEdges95 = new CustomizableEdges();
+            CustomizableEdges customizableEdges96 = new CustomizableEdges();
+            CustomizableEdges customizableEdges97 = new CustomizableEdges();
+            CustomizableEdges customizableEdges98 = new CustomizableEdges();
+            CustomizableEdges customizableEdges99 = new CustomizableEdges();
+            CustomizableEdges customizableEdges100 = new CustomizableEdges();
+            CustomizableEdges customizableEdges101 = new CustomizableEdges();
+            CustomizableEdges customizableEdges102 = new CustomizableEdges();
+            CustomizableEdges customizableEdges103 = new CustomizableEdges();
+            CustomizableEdges customizableEdges104 = new CustomizableEdges();
+            CustomizableEdges customizableEdges105 = new CustomizableEdges();
+            CustomizableEdges customizableEdges106 = new CustomizableEdges();
+            CustomizableEdges customizableEdges107 = new CustomizableEdges();
+            DataGridViewCellStyle dataGridViewCellStyle25 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle26 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle27 = new DataGridViewCellStyle();
+            CustomizableEdges customizableEdges113 = new CustomizableEdges();
+            CustomizableEdges customizableEdges114 = new CustomizableEdges();
+            CustomizableEdges customizableEdges109 = new CustomizableEdges();
+            CustomizableEdges customizableEdges110 = new CustomizableEdges();
+            CustomizableEdges customizableEdges111 = new CustomizableEdges();
+            CustomizableEdges customizableEdges112 = new CustomizableEdges();
+            CustomizableEdges customizableEdges126 = new CustomizableEdges();
+            CustomizableEdges customizableEdges127 = new CustomizableEdges();
+            CustomizableEdges customizableEdges115 = new CustomizableEdges();
+            CustomizableEdges customizableEdges116 = new CustomizableEdges();
+            CustomizableEdges customizableEdges117 = new CustomizableEdges();
+            CustomizableEdges customizableEdges118 = new CustomizableEdges();
+            CustomizableEdges customizableEdges119 = new CustomizableEdges();
+            CustomizableEdges customizableEdges120 = new CustomizableEdges();
+            CustomizableEdges customizableEdges121 = new CustomizableEdges();
+            CustomizableEdges customizableEdges122 = new CustomizableEdges();
+            CustomizableEdges customizableEdges123 = new CustomizableEdges();
+            CustomizableEdges customizableEdges124 = new CustomizableEdges();
+            CustomizableEdges customizableEdges125 = new CustomizableEdges();
+            DataGridViewCellStyle dataGridViewCellStyle28 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle29 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle30 = new DataGridViewCellStyle();
+            CustomizableEdges customizableEdges132 = new CustomizableEdges();
+            CustomizableEdges customizableEdges133 = new CustomizableEdges();
+            CustomizableEdges customizableEdges128 = new CustomizableEdges();
+            CustomizableEdges customizableEdges129 = new CustomizableEdges();
+            CustomizableEdges customizableEdges130 = new CustomizableEdges();
+            CustomizableEdges customizableEdges131 = new CustomizableEdges();
+            CustomizableEdges customizableEdges138 = new CustomizableEdges();
+            CustomizableEdges customizableEdges139 = new CustomizableEdges();
+            CustomizableEdges customizableEdges134 = new CustomizableEdges();
+            CustomizableEdges customizableEdges135 = new CustomizableEdges();
+            CustomizableEdges customizableEdges136 = new CustomizableEdges();
+            CustomizableEdges customizableEdges137 = new CustomizableEdges();
+            DataGridViewCellStyle dataGridViewCellStyle31 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle32 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle33 = new DataGridViewCellStyle();
+            CustomizableEdges customizableEdges144 = new CustomizableEdges();
+            CustomizableEdges customizableEdges145 = new CustomizableEdges();
+            CustomizableEdges customizableEdges140 = new CustomizableEdges();
+            CustomizableEdges customizableEdges141 = new CustomizableEdges();
+            CustomizableEdges customizableEdges142 = new CustomizableEdges();
+            CustomizableEdges customizableEdges143 = new CustomizableEdges();
+            CustomizableEdges customizableEdges150 = new CustomizableEdges();
+            CustomizableEdges customizableEdges151 = new CustomizableEdges();
+            CustomizableEdges customizableEdges146 = new CustomizableEdges();
+            CustomizableEdges customizableEdges147 = new CustomizableEdges();
+            CustomizableEdges customizableEdges148 = new CustomizableEdges();
+            CustomizableEdges customizableEdges149 = new CustomizableEdges();
+            DataGridViewCellStyle dataGridViewCellStyle34 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle35 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle36 = new DataGridViewCellStyle();
+            CustomizableEdges customizableEdges152 = new CustomizableEdges();
+            CustomizableEdges customizableEdges153 = new CustomizableEdges();
+            System.Windows.Forms.DataVisualization.Charting.ChartArea chartArea2 = new System.Windows.Forms.DataVisualization.Charting.ChartArea();
+            System.Windows.Forms.DataVisualization.Charting.Legend legend2 = new System.Windows.Forms.DataVisualization.Charting.Legend();
+            System.Windows.Forms.DataVisualization.Charting.Series series2 = new System.Windows.Forms.DataVisualization.Charting.Series();
+            System.Windows.Forms.DataVisualization.Charting.DataPoint dataPoint3 = new System.Windows.Forms.DataVisualization.Charting.DataPoint(0D, 550D);
+            System.Windows.Forms.DataVisualization.Charting.DataPoint dataPoint4 = new System.Windows.Forms.DataVisualization.Charting.DataPoint(0D, 200D);
+            CustomizableEdges customizableEdges154 = new CustomizableEdges();
+            DataGridViewCellStyle dataGridViewCellStyle37 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle38 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle39 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle40 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle41 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle42 = new DataGridViewCellStyle();
+            CustomizableEdges customizableEdges155 = new CustomizableEdges();
+            CustomizableEdges customizableEdges156 = new CustomizableEdges();
+            CustomizableEdges customizableEdges157 = new CustomizableEdges();
+            CustomizableEdges customizableEdges158 = new CustomizableEdges();
             guna2CustomGradientPanel1 = new Guna.UI2.WinForms.Guna2CustomGradientPanel();
             guna2CustomGradientPanel3 = new Guna.UI2.WinForms.Guna2CustomGradientPanel();
             tcMenuManager = new Guna.UI2.WinForms.Guna2TabControl();
@@ -275,7 +293,7 @@
             lopCol = new DataGridViewTextBoxColumn();
             guna2CustomGradientPanel10 = new Guna.UI2.WinForms.Guna2CustomGradientPanel();
             guna2ShadowPanel8 = new Guna.UI2.WinForms.Guna2ShadowPanel();
-            label24 = new Label();
+            totalSVinBaoCao = new Label();
             label25 = new Label();
             btnDSSVTamVang = new Guna.UI2.WinForms.Guna2ShadowPanel();
             lblTotalSinVienTamVang = new Label();
@@ -335,25 +353,25 @@
             // 
             guna2CustomGradientPanel1.Controls.Add(guna2CustomGradientPanel3);
             guna2CustomGradientPanel1.Controls.Add(guna2CustomGradientPanel2);
-            guna2CustomGradientPanel1.CustomizableEdges = customizableEdges58;
+            guna2CustomGradientPanel1.CustomizableEdges = customizableEdges74;
             guna2CustomGradientPanel1.Location = new Point(1, -1);
             guna2CustomGradientPanel1.Margin = new Padding(2);
             guna2CustomGradientPanel1.Name = "guna2CustomGradientPanel1";
-            guna2CustomGradientPanel1.ShadowDecoration.CustomizableEdges = customizableEdges41;
-            guna2CustomGradientPanel1.Size = new Size(1926, 1106);
+            guna2CustomGradientPanel1.ShadowDecoration.CustomizableEdges = customizableEdges57;
+            guna2CustomGradientPanel1.Size = new Size(1541, 885);
             guna2CustomGradientPanel1.TabIndex = 0;
             // 
             // guna2CustomGradientPanel3
             // 
             guna2CustomGradientPanel3.Controls.Add(tcMenuManager);
-            guna2CustomGradientPanel3.CustomizableEdges = customizableEdges38;
+            guna2CustomGradientPanel3.CustomizableEdges = customizableEdges54;
             guna2CustomGradientPanel3.FillColor = Color.Moccasin;
             guna2CustomGradientPanel3.FillColor4 = Color.Khaki;
-            guna2CustomGradientPanel3.Location = new Point(2, 174);
+            guna2CustomGradientPanel3.Location = new Point(2, 139);
             guna2CustomGradientPanel3.Margin = new Padding(2);
             guna2CustomGradientPanel3.Name = "guna2CustomGradientPanel3";
-            guna2CustomGradientPanel3.ShadowDecoration.CustomizableEdges = customizableEdges55;
-            guna2CustomGradientPanel3.Size = new Size(1920, 930);
+            guna2CustomGradientPanel3.ShadowDecoration.CustomizableEdges = customizableEdges71;
+            guna2CustomGradientPanel3.Size = new Size(1536, 744);
             guna2CustomGradientPanel3.TabIndex = 1;
             // 
             // tcMenuManager
@@ -363,12 +381,12 @@
             tcMenuManager.Controls.Add(tpQuanLiNganhKhoaLop);
             tcMenuManager.Controls.Add(tpBaoCaoThongKe);
             tcMenuManager.Controls.Add(tpQuanLiTaiKhoan);
-            tcMenuManager.ItemSize = new Size(350, 60);
-            tcMenuManager.Location = new Point(30, 22);
+            tcMenuManager.ItemSize = new Size(260, 60);
+            tcMenuManager.Location = new Point(24, 18);
             tcMenuManager.Margin = new Padding(2);
             tcMenuManager.Name = "tcMenuManager";
             tcMenuManager.SelectedIndex = 0;
-            tcMenuManager.Size = new Size(1880, 928);
+            tcMenuManager.Size = new Size(1496, 742);
             tcMenuManager.TabButtonHoverState.BorderColor = Color.Empty;
             tcMenuManager.TabButtonHoverState.FillColor = Color.FromArgb(40, 52, 70);
             tcMenuManager.TabButtonHoverState.Font = new Font("Segoe UI Semibold", 10F);
@@ -384,7 +402,7 @@
             tcMenuManager.TabButtonSelectedState.Font = new Font("Segoe UI Semibold", 10F);
             tcMenuManager.TabButtonSelectedState.ForeColor = Color.White;
             tcMenuManager.TabButtonSelectedState.InnerColor = Color.FromArgb(76, 132, 255);
-            tcMenuManager.TabButtonSize = new Size(350, 60);
+            tcMenuManager.TabButtonSize = new Size(260, 60);
             tcMenuManager.TabButtonTextRenderingHint = System.Drawing.Text.TextRenderingHint.AntiAliasGridFit;
             tcMenuManager.TabIndex = 10;
             tcMenuManager.TabMenuBackColor = Color.FromArgb(33, 42, 57);
@@ -403,7 +421,7 @@
             tpQuanLiSinhVien.Margin = new Padding(2);
             tpQuanLiSinhVien.Name = "tpQuanLiSinhVien";
             tpQuanLiSinhVien.Padding = new Padding(2);
-            tpQuanLiSinhVien.Size = new Size(1872, 860);
+            tpQuanLiSinhVien.Size = new Size(1488, 674);
             tpQuanLiSinhVien.TabIndex = 1;
             tpQuanLiSinhVien.Text = "Quản lí sinh viên";
             // 
@@ -417,17 +435,17 @@
             guna2CustomGradientPanel4.Controls.Add(btnLamMoi);
             guna2CustomGradientPanel4.Controls.Add(cboFieldForSearchSinhVien);
             guna2CustomGradientPanel4.Controls.Add(label3);
-            guna2CustomGradientPanel4.CustomizableEdges = customizableEdges3;
+            guna2CustomGradientPanel4.CustomizableEdges = customizableEdges82;
             guna2CustomGradientPanel4.FillColor = Color.LightPink;
             guna2CustomGradientPanel4.FillColor3 = Color.LightGoldenrodYellow;
-            guna2CustomGradientPanel4.Location = new Point(1299, 14);
+            guna2CustomGradientPanel4.Location = new Point(1039, 11);
             guna2CustomGradientPanel4.Margin = new Padding(2);
             guna2CustomGradientPanel4.Name = "guna2CustomGradientPanel4";
             guna2CustomGradientPanel4.ShadowDecoration.BorderRadius = 15;
-            guna2CustomGradientPanel4.ShadowDecoration.CustomizableEdges = customizableEdges4;
+            guna2CustomGradientPanel4.ShadowDecoration.CustomizableEdges = customizableEdges83;
             guna2CustomGradientPanel4.ShadowDecoration.Depth = 15;
             guna2CustomGradientPanel4.ShadowDecoration.Enabled = true;
-            guna2CustomGradientPanel4.Size = new Size(494, 201);
+            guna2CustomGradientPanel4.Size = new Size(395, 161);
             guna2CustomGradientPanel4.TabIndex = 11;
             // 
             // btnTimKiemForStudent
@@ -437,10 +455,10 @@
             btnTimKiemForStudent.IconColor = Color.Black;
             btnTimKiemForStudent.IconFont = FontAwesome.Sharp.IconFont.Auto;
             btnTimKiemForStudent.ImageAlign = ContentAlignment.MiddleLeft;
-            btnTimKiemForStudent.Location = new Point(16, 129);
+            btnTimKiemForStudent.Location = new Point(13, 103);
             btnTimKiemForStudent.Margin = new Padding(2);
             btnTimKiemForStudent.Name = "btnTimKiemForStudent";
-            btnTimKiemForStudent.Size = new Size(139, 59);
+            btnTimKiemForStudent.Size = new Size(111, 47);
             btnTimKiemForStudent.TabIndex = 5;
             btnTimKiemForStudent.Text = "Tìm kiếm";
             btnTimKiemForStudent.TextAlign = ContentAlignment.MiddleRight;
@@ -450,10 +468,9 @@
             // cboSearchSinhVien
             // 
             cboSearchSinhVien.FormattingEnabled = true;
-            cboSearchSinhVien.Location = new Point(192, 52);
-            cboSearchSinhVien.Margin = new Padding(4);
+            cboSearchSinhVien.Location = new Point(154, 42);
             cboSearchSinhVien.Name = "cboSearchSinhVien";
-            cboSearchSinhVien.Size = new Size(285, 33);
+            cboSearchSinhVien.Size = new Size(229, 28);
             cboSearchSinhVien.TabIndex = 4;
             // 
             // btnLamMoi
@@ -466,10 +483,10 @@
             btnLamMoi.IconColor = Color.Black;
             btnLamMoi.IconFont = FontAwesome.Sharp.IconFont.Auto;
             btnLamMoi.ImageAlign = ContentAlignment.MiddleLeft;
-            btnLamMoi.Location = new Point(232, 129);
+            btnLamMoi.Location = new Point(186, 103);
             btnLamMoi.Margin = new Padding(2);
             btnLamMoi.Name = "btnLamMoi";
-            btnLamMoi.Size = new Size(152, 56);
+            btnLamMoi.Size = new Size(122, 45);
             btnLamMoi.TabIndex = 3;
             btnLamMoi.Text = "Làm mới";
             btnLamMoi.TextAlign = ContentAlignment.MiddleRight;
@@ -480,7 +497,7 @@
             // 
             cboFieldForSearchSinhVien.BackColor = Color.Transparent;
             cboFieldForSearchSinhVien.BorderColor = Color.Black;
-            cboFieldForSearchSinhVien.CustomizableEdges = customizableEdges1;
+            cboFieldForSearchSinhVien.CustomizableEdges = customizableEdges80;
             cboFieldForSearchSinhVien.DrawMode = DrawMode.OwnerDrawFixed;
             cboFieldForSearchSinhVien.DropDownStyle = ComboBoxStyle.DropDownList;
             cboFieldForSearchSinhVien.FocusedColor = Color.FromArgb(94, 148, 255);
@@ -489,11 +506,11 @@
             cboFieldForSearchSinhVien.ForeColor = Color.FromArgb(68, 88, 112);
             cboFieldForSearchSinhVien.ItemHeight = 30;
             cboFieldForSearchSinhVien.Items.AddRange(new object[] { "Mã SV", "Lớp", "Ngành", "Trạng thái" });
-            cboFieldForSearchSinhVien.Location = new Point(2, 52);
+            cboFieldForSearchSinhVien.Location = new Point(2, 42);
             cboFieldForSearchSinhVien.Margin = new Padding(2);
             cboFieldForSearchSinhVien.Name = "cboFieldForSearchSinhVien";
-            cboFieldForSearchSinhVien.ShadowDecoration.CustomizableEdges = customizableEdges2;
-            cboFieldForSearchSinhVien.Size = new Size(168, 36);
+            cboFieldForSearchSinhVien.ShadowDecoration.CustomizableEdges = customizableEdges81;
+            cboFieldForSearchSinhVien.Size = new Size(135, 36);
             cboFieldForSearchSinhVien.TabIndex = 1;
             cboFieldForSearchSinhVien.SelectedIndexChanged += cboFieldForSearchSinhVien_SelectedIndexChanged;
             cboFieldForSearchSinhVien.TextChanged += cboFieldForSearchSinhVien_TextChanged;
@@ -502,10 +519,10 @@
             // 
             label3.AutoSize = true;
             label3.Font = new Font("Segoe UI", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 163);
-            label3.Location = new Point(16, 5);
+            label3.Location = new Point(13, 4);
             label3.Margin = new Padding(2, 0, 2, 0);
             label3.Name = "label3";
-            label3.Size = new Size(104, 30);
+            label3.Size = new Size(86, 23);
             label3.TabIndex = 0;
             label3.Text = "Tìm kiếm";
             // 
@@ -515,37 +532,38 @@
             dgvSinhVien.AllowUserToDeleteRows = false;
             dgvSinhVien.AllowUserToResizeColumns = false;
             dgvSinhVien.AllowUserToResizeRows = false;
-            dataGridViewCellStyle1.BackColor = Color.White;
-            dgvSinhVien.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle1;
+            dataGridViewCellStyle22.BackColor = Color.White;
+            dgvSinhVien.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle22;
             dgvSinhVien.AutoSizeRowsMode = DataGridViewAutoSizeRowsMode.AllCells;
             dgvSinhVien.BorderStyle = BorderStyle.Fixed3D;
-            dataGridViewCellStyle2.Alignment = DataGridViewContentAlignment.MiddleCenter;
-            dataGridViewCellStyle2.BackColor = Color.FromArgb(100, 88, 255);
-            dataGridViewCellStyle2.Font = new Font("Segoe UI", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 163);
-            dataGridViewCellStyle2.ForeColor = Color.White;
-            dataGridViewCellStyle2.Padding = new Padding(2);
-            dataGridViewCellStyle2.SelectionBackColor = SystemColors.Highlight;
-            dataGridViewCellStyle2.SelectionForeColor = SystemColors.HighlightText;
-            dataGridViewCellStyle2.WrapMode = DataGridViewTriState.True;
-            dgvSinhVien.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle2;
+            dataGridViewCellStyle23.Alignment = DataGridViewContentAlignment.MiddleCenter;
+            dataGridViewCellStyle23.BackColor = Color.FromArgb(100, 88, 255);
+            dataGridViewCellStyle23.Font = new Font("Segoe UI", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 163);
+            dataGridViewCellStyle23.ForeColor = Color.White;
+            dataGridViewCellStyle23.Padding = new Padding(2);
+            dataGridViewCellStyle23.SelectionBackColor = SystemColors.Highlight;
+            dataGridViewCellStyle23.SelectionForeColor = SystemColors.HighlightText;
+            dataGridViewCellStyle23.WrapMode = DataGridViewTriState.True;
+            dgvSinhVien.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle23;
             dgvSinhVien.ColumnHeadersHeight = 65;
             dgvSinhVien.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.EnableResizing;
             dgvSinhVien.Columns.AddRange(new DataGridViewColumn[] { msvColInDgvSV, tenSVColInDgvSV, ngaySinhColInDgvSv, gtColInDgvSV, dcColInDgvSV, sdtColInDgvSV, danTocInDgvSV, tonGiaoInDgvSV, emailInDgvSV, cccdColInDgvSV, noiSinhColInDgvSV, trangThaiColInDgvSV, lopColInDgvSV, nganhInDgvSV, khoaInDgvSV });
-            dataGridViewCellStyle3.Alignment = DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle3.BackColor = Color.White;
-            dataGridViewCellStyle3.Font = new Font("Segoe UI", 9F);
-            dataGridViewCellStyle3.ForeColor = Color.FromArgb(71, 69, 94);
-            dataGridViewCellStyle3.SelectionBackColor = Color.FromArgb(231, 229, 255);
-            dataGridViewCellStyle3.SelectionForeColor = Color.FromArgb(71, 69, 94);
-            dataGridViewCellStyle3.WrapMode = DataGridViewTriState.False;
-            dgvSinhVien.DefaultCellStyle = dataGridViewCellStyle3;
+            dataGridViewCellStyle24.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle24.BackColor = Color.White;
+            dataGridViewCellStyle24.Font = new Font("Segoe UI", 9F);
+            dataGridViewCellStyle24.ForeColor = Color.FromArgb(71, 69, 94);
+            dataGridViewCellStyle24.SelectionBackColor = Color.FromArgb(231, 229, 255);
+            dataGridViewCellStyle24.SelectionForeColor = Color.FromArgb(71, 69, 94);
+            dataGridViewCellStyle24.WrapMode = DataGridViewTriState.False;
+            dgvSinhVien.DefaultCellStyle = dataGridViewCellStyle24;
             dgvSinhVien.GridColor = Color.Silver;
-            dgvSinhVien.Location = new Point(5, 219);
+            dgvSinhVien.Location = new Point(4, 175);
             dgvSinhVien.Margin = new Padding(2);
             dgvSinhVien.Name = "dgvSinhVien";
             dgvSinhVien.RowHeadersVisible = false;
             dgvSinhVien.RowHeadersWidth = 62;
-            dgvSinhVien.Size = new Size(1900, 619);
+            dgvSinhVien.RowTemplate.Height = 33;
+            dgvSinhVien.Size = new Size(1520, 495);
             dgvSinhVien.TabIndex = 10;
             dgvSinhVien.ThemeStyle.AlternatingRowsStyle.BackColor = Color.White;
             dgvSinhVien.ThemeStyle.AlternatingRowsStyle.Font = null;
@@ -674,17 +692,16 @@
             guna2GroupBox1.Controls.Add(btnSuaSinhVien);
             guna2GroupBox1.Controls.Add(btnLuuFile);
             guna2GroupBox1.CustomBorderColor = Color.LightSeaGreen;
-            guna2GroupBox1.CustomizableEdges = customizableEdges5;
+            guna2GroupBox1.CustomizableEdges = customizableEdges84;
             guna2GroupBox1.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 163);
             guna2GroupBox1.ForeColor = Color.Black;
-            guna2GroupBox1.Location = new Point(634, 11);
-            guna2GroupBox1.Margin = new Padding(4);
+            guna2GroupBox1.Location = new Point(507, 9);
             guna2GroupBox1.Name = "guna2GroupBox1";
             guna2GroupBox1.ShadowDecoration.BorderRadius = 15;
-            guna2GroupBox1.ShadowDecoration.CustomizableEdges = customizableEdges6;
+            guna2GroupBox1.ShadowDecoration.CustomizableEdges = customizableEdges85;
             guna2GroupBox1.ShadowDecoration.Depth = 15;
             guna2GroupBox1.ShadowDecoration.Enabled = true;
-            guna2GroupBox1.Size = new Size(531, 201);
+            guna2GroupBox1.Size = new Size(425, 161);
             guna2GroupBox1.TabIndex = 9;
             guna2GroupBox1.Text = "Chức năng";
             guna2GroupBox1.TextAlign = HorizontalAlignment.Center;
@@ -700,10 +717,10 @@
             btnXoaSinhVien.IconColor = Color.Black;
             btnXoaSinhVien.IconFont = FontAwesome.Sharp.IconFont.Auto;
             btnXoaSinhVien.ImageAlign = ContentAlignment.MiddleLeft;
-            btnXoaSinhVien.Location = new Point(306, 140);
-            btnXoaSinhVien.Margin = new Padding(5);
+            btnXoaSinhVien.Location = new Point(245, 112);
+            btnXoaSinhVien.Margin = new Padding(4);
             btnXoaSinhVien.Name = "btnXoaSinhVien";
-            btnXoaSinhVien.Size = new Size(206, 48);
+            btnXoaSinhVien.Size = new Size(165, 38);
             btnXoaSinhVien.TabIndex = 8;
             btnXoaSinhVien.Text = "Xóa";
             btnXoaSinhVien.UseVisualStyleBackColor = false;
@@ -721,11 +738,10 @@
             btnThemSinhVien.IconFont = FontAwesome.Sharp.IconFont.Auto;
             btnThemSinhVien.IconSize = 25;
             btnThemSinhVien.ImageAlign = ContentAlignment.MiddleLeft;
-            btnThemSinhVien.Location = new Point(22, 61);
-            btnThemSinhVien.Margin = new Padding(4);
+            btnThemSinhVien.Location = new Point(18, 49);
             btnThemSinhVien.Name = "btnThemSinhVien";
             btnThemSinhVien.RightToLeft = RightToLeft.No;
-            btnThemSinhVien.Size = new Size(206, 48);
+            btnThemSinhVien.Size = new Size(165, 38);
             btnThemSinhVien.TabIndex = 4;
             btnThemSinhVien.Text = "+ Thêm sinh viên mới";
             btnThemSinhVien.UseVisualStyleBackColor = false;
@@ -743,10 +759,9 @@
             btnSuaSinhVien.IconColor = Color.Black;
             btnSuaSinhVien.IconFont = FontAwesome.Sharp.IconFont.Auto;
             btnSuaSinhVien.ImageAlign = ContentAlignment.MiddleLeft;
-            btnSuaSinhVien.Location = new Point(306, 61);
-            btnSuaSinhVien.Margin = new Padding(4);
+            btnSuaSinhVien.Location = new Point(245, 49);
             btnSuaSinhVien.Name = "btnSuaSinhVien";
-            btnSuaSinhVien.Size = new Size(206, 48);
+            btnSuaSinhVien.Size = new Size(165, 38);
             btnSuaSinhVien.TabIndex = 7;
             btnSuaSinhVien.Text = "Sửa";
             btnSuaSinhVien.UseVisualStyleBackColor = false;
@@ -763,10 +778,10 @@
             btnLuuFile.IconColor = Color.Black;
             btnLuuFile.IconFont = FontAwesome.Sharp.IconFont.Auto;
             btnLuuFile.ImageAlign = ContentAlignment.MiddleLeft;
-            btnLuuFile.Location = new Point(22, 140);
+            btnLuuFile.Location = new Point(18, 112);
             btnLuuFile.Margin = new Padding(0);
             btnLuuFile.Name = "btnLuuFile";
-            btnLuuFile.Size = new Size(206, 48);
+            btnLuuFile.Size = new Size(165, 38);
             btnLuuFile.TabIndex = 6;
             btnLuuFile.Text = "Lưu file";
             btnLuuFile.UseVisualStyleBackColor = false;
@@ -778,23 +793,23 @@
             guna2ShadowPanel1.Controls.Add(TongSoSV);
             guna2ShadowPanel1.Controls.Add(label1);
             guna2ShadowPanel1.FillColor = Color.White;
-            guna2ShadowPanel1.Location = new Point(21, 5);
+            guna2ShadowPanel1.Location = new Point(17, 4);
             guna2ShadowPanel1.Margin = new Padding(2);
             guna2ShadowPanel1.Name = "guna2ShadowPanel1";
             guna2ShadowPanel1.Radius = 12;
             guna2ShadowPanel1.ShadowColor = SystemColors.ActiveCaptionText;
             guna2ShadowPanel1.ShadowShift = 4;
             guna2ShadowPanel1.ShadowStyle = Guna.UI2.WinForms.Guna2ShadowPanel.ShadowMode.Dropped;
-            guna2ShadowPanel1.Size = new Size(420, 208);
+            guna2ShadowPanel1.Size = new Size(336, 166);
             guna2ShadowPanel1.TabIndex = 3;
             // 
             // TongSoSV
             // 
             TongSoSV.Font = new Font("Yu Gothic UI", 22F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            TongSoSV.Location = new Point(14, 20);
+            TongSoSV.Location = new Point(11, 16);
             TongSoSV.Margin = new Padding(2, 0, 2, 0);
             TongSoSV.Name = "TongSoSV";
-            TongSoSV.Size = new Size(158, 54);
+            TongSoSV.Size = new Size(126, 43);
             TongSoSV.TabIndex = 2;
             TongSoSV.Text = "1234";
             // 
@@ -802,10 +817,10 @@
             // 
             label1.AutoSize = true;
             label1.Font = new Font("Segoe UI", 10F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label1.Location = new Point(14, 89);
+            label1.Location = new Point(11, 71);
             label1.Margin = new Padding(2, 0, 2, 0);
             label1.Name = "label1";
-            label1.Size = new Size(193, 56);
+            label1.Size = new Size(162, 46);
             label1.TabIndex = 1;
             label1.Text = "Tổng số sinh viên \r\ncó trong danh sách";
             // 
@@ -820,7 +835,7 @@
             tpQuanLiHoSo.Location = new Point(4, 64);
             tpQuanLiHoSo.Margin = new Padding(2);
             tpQuanLiHoSo.Name = "tpQuanLiHoSo";
-            tpQuanLiHoSo.Size = new Size(1872, 860);
+            tpQuanLiHoSo.Size = new Size(1488, 674);
             tpQuanLiHoSo.TabIndex = 2;
             tpQuanLiHoSo.Text = "Quản lí hồ sơ sinh viên";
             // 
@@ -828,10 +843,10 @@
             // 
             guna2HtmlLabel6.BackColor = Color.Transparent;
             guna2HtmlLabel6.Font = new Font("Segoe UI", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 163);
-            guna2HtmlLabel6.Location = new Point(1307, -2);
-            guna2HtmlLabel6.Margin = new Padding(2, 2, 2, 20);
+            guna2HtmlLabel6.Location = new Point(1046, -2);
+            guna2HtmlLabel6.Margin = new Padding(2, 2, 2, 16);
             guna2HtmlLabel6.Name = "guna2HtmlLabel6";
-            guna2HtmlLabel6.Size = new Size(91, 30);
+            guna2HtmlLabel6.Size = new Size(79, 25);
             guna2HtmlLabel6.TabIndex = 5;
             guna2HtmlLabel6.Text = "Tìm kiếm";
             guna2HtmlLabel6.TextAlignment = ContentAlignment.MiddleCenter;
@@ -844,17 +859,16 @@
             guna2GroupBox2.Controls.Add(btnXoaHS);
             guna2GroupBox2.Controls.Add(btnSuaHS);
             guna2GroupBox2.CustomBorderColor = Color.BurlyWood;
-            guna2GroupBox2.CustomizableEdges = customizableEdges13;
+            guna2GroupBox2.CustomizableEdges = customizableEdges92;
             guna2GroupBox2.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 163);
             guna2GroupBox2.ForeColor = Color.Black;
-            guna2GroupBox2.Location = new Point(664, 11);
-            guna2GroupBox2.Margin = new Padding(4);
+            guna2GroupBox2.Location = new Point(531, 9);
             guna2GroupBox2.Name = "guna2GroupBox2";
             guna2GroupBox2.ShadowDecoration.BorderRadius = 20;
-            guna2GroupBox2.ShadowDecoration.CustomizableEdges = customizableEdges14;
+            guna2GroupBox2.ShadowDecoration.CustomizableEdges = customizableEdges93;
             guna2GroupBox2.ShadowDecoration.Depth = 20;
             guna2GroupBox2.ShadowDecoration.Enabled = true;
-            guna2GroupBox2.Size = new Size(490, 215);
+            guna2GroupBox2.Size = new Size(392, 172);
             guna2GroupBox2.TabIndex = 4;
             guna2GroupBox2.Text = "Chức năng ";
             guna2GroupBox2.TextAlign = HorizontalAlignment.Center;
@@ -863,7 +877,7 @@
             // 
             guna2Button1.BackColor = Color.Transparent;
             guna2Button1.BorderRadius = 10;
-            guna2Button1.CustomizableEdges = customizableEdges7;
+            guna2Button1.CustomizableEdges = customizableEdges86;
             guna2Button1.DisabledState.BorderColor = Color.DarkGray;
             guna2Button1.DisabledState.CustomBorderColor = Color.DarkGray;
             guna2Button1.DisabledState.FillColor = Color.FromArgb(169, 169, 169);
@@ -872,15 +886,15 @@
             guna2Button1.Font = new Font("Segoe UI", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 163);
             guna2Button1.ForeColor = Color.White;
             guna2Button1.HoverState.ForeColor = Color.Black;
-            guna2Button1.Location = new Point(2, 62);
+            guna2Button1.Location = new Point(2, 50);
             guna2Button1.Margin = new Padding(2);
             guna2Button1.Name = "guna2Button1";
             guna2Button1.ShadowDecoration.BorderRadius = 15;
             guna2Button1.ShadowDecoration.Color = Color.DimGray;
-            guna2Button1.ShadowDecoration.CustomizableEdges = customizableEdges8;
+            guna2Button1.ShadowDecoration.CustomizableEdges = customizableEdges87;
             guna2Button1.ShadowDecoration.Depth = 15;
             guna2Button1.ShadowDecoration.Enabled = true;
-            guna2Button1.Size = new Size(206, 56);
+            guna2Button1.Size = new Size(165, 45);
             guna2Button1.TabIndex = 0;
             guna2Button1.Text = "Xem chi tiết";
             guna2Button1.Click += guna2Button1_Click_1;
@@ -889,7 +903,7 @@
             // 
             btnXoaHS.BackColor = Color.Transparent;
             btnXoaHS.BorderRadius = 10;
-            btnXoaHS.CustomizableEdges = customizableEdges9;
+            btnXoaHS.CustomizableEdges = customizableEdges88;
             btnXoaHS.DisabledState.BorderColor = Color.DarkGray;
             btnXoaHS.DisabledState.CustomBorderColor = Color.DarkGray;
             btnXoaHS.DisabledState.FillColor = Color.FromArgb(169, 169, 169);
@@ -898,15 +912,15 @@
             btnXoaHS.Font = new Font("Segoe UI", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 163);
             btnXoaHS.ForeColor = Color.White;
             btnXoaHS.HoverState.ForeColor = Color.Black;
-            btnXoaHS.Location = new Point(281, 62);
+            btnXoaHS.Location = new Point(225, 50);
             btnXoaHS.Margin = new Padding(2);
             btnXoaHS.Name = "btnXoaHS";
             btnXoaHS.ShadowDecoration.BorderRadius = 15;
             btnXoaHS.ShadowDecoration.Color = Color.DimGray;
-            btnXoaHS.ShadowDecoration.CustomizableEdges = customizableEdges10;
+            btnXoaHS.ShadowDecoration.CustomizableEdges = customizableEdges89;
             btnXoaHS.ShadowDecoration.Depth = 15;
             btnXoaHS.ShadowDecoration.Enabled = true;
-            btnXoaHS.Size = new Size(206, 56);
+            btnXoaHS.Size = new Size(165, 45);
             btnXoaHS.TabIndex = 0;
             btnXoaHS.Text = "Xóa hồ sơ";
             btnXoaHS.Click += guna2Button2_Click;
@@ -915,7 +929,7 @@
             // 
             btnSuaHS.BackColor = Color.Transparent;
             btnSuaHS.BorderRadius = 10;
-            btnSuaHS.CustomizableEdges = customizableEdges11;
+            btnSuaHS.CustomizableEdges = customizableEdges90;
             btnSuaHS.DisabledState.BorderColor = Color.DarkGray;
             btnSuaHS.DisabledState.CustomBorderColor = Color.DarkGray;
             btnSuaHS.DisabledState.FillColor = Color.FromArgb(169, 169, 169);
@@ -924,15 +938,15 @@
             btnSuaHS.Font = new Font("Segoe UI", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 163);
             btnSuaHS.ForeColor = Color.White;
             btnSuaHS.HoverState.ForeColor = Color.Black;
-            btnSuaHS.Location = new Point(144, 145);
+            btnSuaHS.Location = new Point(115, 116);
             btnSuaHS.Margin = new Padding(2);
             btnSuaHS.Name = "btnSuaHS";
             btnSuaHS.ShadowDecoration.BorderRadius = 15;
             btnSuaHS.ShadowDecoration.Color = Color.DimGray;
-            btnSuaHS.ShadowDecoration.CustomizableEdges = customizableEdges12;
+            btnSuaHS.ShadowDecoration.CustomizableEdges = customizableEdges91;
             btnSuaHS.ShadowDecoration.Depth = 15;
             btnSuaHS.ShadowDecoration.Enabled = true;
-            btnSuaHS.Size = new Size(206, 56);
+            btnSuaHS.Size = new Size(165, 45);
             btnSuaHS.TabIndex = 0;
             btnSuaHS.Text = "Sửa hồ sơ";
             btnSuaHS.Click += btnSuaHS_Click;
@@ -943,13 +957,12 @@
             guna2ShadowPanel5.Controls.Add(guna2HtmlLabel5);
             guna2ShadowPanel5.Controls.Add(lblTotalProfile);
             guna2ShadowPanel5.FillColor = Color.White;
-            guna2ShadowPanel5.Location = new Point(4, 4);
-            guna2ShadowPanel5.Margin = new Padding(4);
+            guna2ShadowPanel5.Location = new Point(3, 3);
             guna2ShadowPanel5.Name = "guna2ShadowPanel5";
             guna2ShadowPanel5.Radius = 12;
             guna2ShadowPanel5.ShadowColor = Color.Black;
             guna2ShadowPanel5.ShadowStyle = Guna.UI2.WinForms.Guna2ShadowPanel.ShadowMode.Dropped;
-            guna2ShadowPanel5.Size = new Size(444, 222);
+            guna2ShadowPanel5.Size = new Size(355, 178);
             guna2ShadowPanel5.TabIndex = 3;
             // 
             // guna2HtmlLabel5
@@ -957,10 +970,9 @@
             guna2HtmlLabel5.AutoSize = false;
             guna2HtmlLabel5.BackColor = Color.Transparent;
             guna2HtmlLabel5.Font = new Font("Segoe UI", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            guna2HtmlLabel5.Location = new Point(25, 96);
-            guna2HtmlLabel5.Margin = new Padding(4);
+            guna2HtmlLabel5.Location = new Point(20, 77);
             guna2HtmlLabel5.Name = "guna2HtmlLabel5";
-            guna2HtmlLabel5.Size = new Size(175, 72);
+            guna2HtmlLabel5.Size = new Size(140, 58);
             guna2HtmlLabel5.TabIndex = 1;
             guna2HtmlLabel5.Text = "Tổng số hồ sơ có trong danh sách";
             guna2HtmlLabel5.Click += guna2HtmlLabel5_Click;
@@ -970,10 +982,9 @@
             lblTotalProfile.AutoSize = false;
             lblTotalProfile.BackColor = Color.Transparent;
             lblTotalProfile.Font = new Font("Yu Gothic UI", 22.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            lblTotalProfile.Location = new Point(25, 18);
-            lblTotalProfile.Margin = new Padding(4);
+            lblTotalProfile.Location = new Point(20, 14);
             lblTotalProfile.Name = "lblTotalProfile";
-            lblTotalProfile.Size = new Size(175, 56);
+            lblTotalProfile.Size = new Size(140, 45);
             lblTotalProfile.TabIndex = 0;
             lblTotalProfile.Text = "1234";
             // 
@@ -993,34 +1004,34 @@
             guna2CustomGradientPanel11.Controls.Add(cboOptions);
             guna2CustomGradientPanel11.Controls.Add(btnSearch);
             guna2CustomGradientPanel11.Controls.Add(cboTrangThai);
-            guna2CustomGradientPanel11.CustomizableEdges = customizableEdges29;
+            guna2CustomGradientPanel11.CustomizableEdges = customizableEdges108;
             guna2CustomGradientPanel11.FillColor = Color.Lime;
             guna2CustomGradientPanel11.FillColor4 = Color.MediumTurquoise;
-            guna2CustomGradientPanel11.Location = new Point(1289, 22);
+            guna2CustomGradientPanel11.Location = new Point(1031, 18);
             guna2CustomGradientPanel11.Margin = new Padding(2);
             guna2CustomGradientPanel11.Name = "guna2CustomGradientPanel11";
             guna2CustomGradientPanel11.ShadowDecoration.BorderRadius = 20;
-            guna2CustomGradientPanel11.ShadowDecoration.CustomizableEdges = customizableEdges14;
+            guna2CustomGradientPanel11.ShadowDecoration.CustomizableEdges = customizableEdges93;
             guna2CustomGradientPanel11.ShadowDecoration.Depth = 20;
             guna2CustomGradientPanel11.ShadowDecoration.Enabled = true;
-            guna2CustomGradientPanel11.Size = new Size(571, 205);
+            guna2CustomGradientPanel11.Size = new Size(457, 164);
             guna2CustomGradientPanel11.TabIndex = 2;
             // 
             // lblmsv
             // 
             lblmsv.BackColor = Color.Transparent;
             lblmsv.Font = new Font("Segoe UI", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 163);
-            lblmsv.Location = new Point(244, 40);
+            lblmsv.Location = new Point(195, 32);
             lblmsv.Margin = new Padding(2);
             lblmsv.Name = "lblmsv";
-            lblmsv.Size = new Size(124, 30);
+            lblmsv.Size = new Size(103, 25);
             lblmsv.TabIndex = 8;
             lblmsv.Text = "Mã sinh viên";
             // 
             // txtmhs
             // 
             txtmhs.BorderRadius = 10;
-            txtmhs.CustomizableEdges = customizableEdges15;
+            txtmhs.CustomizableEdges = customizableEdges94;
             txtmhs.DefaultText = "";
             txtmhs.DisabledState.BorderColor = Color.FromArgb(208, 208, 208);
             txtmhs.DisabledState.FillColor = Color.FromArgb(226, 226, 226);
@@ -1029,20 +1040,20 @@
             txtmhs.FocusedState.BorderColor = Color.FromArgb(94, 148, 255);
             txtmhs.Font = new Font("Segoe UI", 9F);
             txtmhs.HoverState.BorderColor = Color.FromArgb(94, 148, 255);
-            txtmhs.Location = new Point(378, 25);
-            txtmhs.Margin = new Padding(2, 4, 2, 4);
+            txtmhs.Location = new Point(302, 20);
+            txtmhs.Margin = new Padding(2, 3, 2, 3);
             txtmhs.Name = "txtmhs";
             txtmhs.PlaceholderText = "";
             txtmhs.SelectedText = "";
-            txtmhs.ShadowDecoration.CustomizableEdges = customizableEdges16;
-            txtmhs.Size = new Size(189, 45);
+            txtmhs.ShadowDecoration.CustomizableEdges = customizableEdges95;
+            txtmhs.Size = new Size(151, 36);
             txtmhs.TabIndex = 9;
             txtmhs.TextChanged += txtmhs_TextChanged;
             // 
             // txtmsv
             // 
             txtmsv.BorderRadius = 10;
-            txtmsv.CustomizableEdges = customizableEdges17;
+            txtmsv.CustomizableEdges = customizableEdges96;
             txtmsv.DefaultText = "";
             txtmsv.DisabledState.BorderColor = Color.FromArgb(208, 208, 208);
             txtmsv.DisabledState.FillColor = Color.FromArgb(226, 226, 226);
@@ -1051,23 +1062,23 @@
             txtmsv.FocusedState.BorderColor = Color.FromArgb(94, 148, 255);
             txtmsv.Font = new Font("Segoe UI", 9F);
             txtmsv.HoverState.BorderColor = Color.FromArgb(94, 148, 255);
-            txtmsv.Location = new Point(378, 25);
-            txtmsv.Margin = new Padding(2, 4, 2, 4);
+            txtmsv.Location = new Point(302, 20);
+            txtmsv.Margin = new Padding(2, 3, 2, 3);
             txtmsv.Name = "txtmsv";
             txtmsv.PlaceholderText = "";
             txtmsv.SelectedText = "";
-            txtmsv.ShadowDecoration.CustomizableEdges = customizableEdges18;
-            txtmsv.Size = new Size(189, 45);
+            txtmsv.ShadowDecoration.CustomizableEdges = customizableEdges97;
+            txtmsv.Size = new Size(151, 36);
             txtmsv.TabIndex = 10;
             // 
             // lblmhs
             // 
             lblmhs.BackColor = Color.Transparent;
             lblmhs.Font = new Font("Segoe UI", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 163);
-            lblmhs.Location = new Point(244, 39);
+            lblmhs.Location = new Point(195, 31);
             lblmhs.Margin = new Padding(2);
             lblmhs.Name = "lblmhs";
-            lblmhs.Size = new Size(91, 30);
+            lblmhs.Size = new Size(76, 25);
             lblmhs.TabIndex = 10;
             lblmhs.Text = "Mã hồ sơ";
             lblmhs.Click += lblmhs_Click;
@@ -1076,17 +1087,17 @@
             // 
             lblMasv.BackColor = Color.Transparent;
             lblMasv.Font = new Font("Segoe UI", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 163);
-            lblMasv.Location = new Point(244, 154);
+            lblMasv.Location = new Point(195, 123);
             lblMasv.Margin = new Padding(2);
             lblMasv.Name = "lblMasv";
-            lblMasv.Size = new Size(124, 30);
+            lblMasv.Size = new Size(103, 25);
             lblMasv.TabIndex = 7;
             lblMasv.Text = "Mã sinh viên";
             // 
             // txtMasv
             // 
             txtMasv.BorderRadius = 10;
-            txtMasv.CustomizableEdges = customizableEdges19;
+            txtMasv.CustomizableEdges = customizableEdges98;
             txtMasv.DefaultText = "";
             txtMasv.DisabledState.BorderColor = Color.FromArgb(208, 208, 208);
             txtMasv.DisabledState.FillColor = Color.FromArgb(226, 226, 226);
@@ -1095,30 +1106,30 @@
             txtMasv.FocusedState.BorderColor = Color.FromArgb(94, 148, 255);
             txtMasv.Font = new Font("Segoe UI", 9F);
             txtMasv.HoverState.BorderColor = Color.FromArgb(94, 148, 255);
-            txtMasv.Location = new Point(378, 145);
-            txtMasv.Margin = new Padding(2, 4, 2, 4);
+            txtMasv.Location = new Point(302, 116);
+            txtMasv.Margin = new Padding(2, 3, 2, 3);
             txtMasv.Name = "txtMasv";
             txtMasv.PlaceholderText = "";
             txtMasv.SelectedText = "";
-            txtMasv.ShadowDecoration.CustomizableEdges = customizableEdges20;
-            txtMasv.Size = new Size(189, 40);
+            txtMasv.ShadowDecoration.CustomizableEdges = customizableEdges99;
+            txtMasv.Size = new Size(151, 32);
             txtMasv.TabIndex = 8;
             // 
             // lblMahs
             // 
             lblMahs.BackColor = Color.Transparent;
             lblMahs.Font = new Font("Segoe UI", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 163);
-            lblMahs.Location = new Point(244, 94);
+            lblMahs.Location = new Point(195, 75);
             lblMahs.Margin = new Padding(2);
             lblMahs.Name = "lblMahs";
-            lblMahs.Size = new Size(91, 30);
+            lblMahs.Size = new Size(76, 25);
             lblMahs.TabIndex = 6;
             lblMahs.Text = "Mã hồ sơ";
             // 
             // txtMahs
             // 
             txtMahs.BorderRadius = 10;
-            txtMahs.CustomizableEdges = customizableEdges21;
+            txtMahs.CustomizableEdges = customizableEdges100;
             txtMahs.DefaultText = "";
             txtMahs.DisabledState.BorderColor = Color.FromArgb(208, 208, 208);
             txtMahs.DisabledState.FillColor = Color.FromArgb(226, 226, 226);
@@ -1127,13 +1138,13 @@
             txtMahs.FocusedState.BorderColor = Color.FromArgb(94, 148, 255);
             txtMahs.Font = new Font("Segoe UI", 9F);
             txtMahs.HoverState.BorderColor = Color.FromArgb(94, 148, 255);
-            txtMahs.Location = new Point(378, 85);
-            txtMahs.Margin = new Padding(2, 4, 2, 4);
+            txtMahs.Location = new Point(302, 68);
+            txtMahs.Margin = new Padding(2, 3, 2, 3);
             txtMahs.Name = "txtMahs";
             txtMahs.PlaceholderText = "";
             txtMahs.SelectedText = "";
-            txtMahs.ShadowDecoration.CustomizableEdges = customizableEdges22;
-            txtMahs.Size = new Size(189, 40);
+            txtMahs.ShadowDecoration.CustomizableEdges = customizableEdges101;
+            txtMahs.Size = new Size(151, 32);
             txtMahs.TabIndex = 7;
             txtMahs.TextChanged += txtMahs_TextChanged;
             // 
@@ -1143,7 +1154,7 @@
             cboOptions.BorderColor = Color.Black;
             cboOptions.BorderRadius = 10;
             cboOptions.BorderThickness = 0;
-            cboOptions.CustomizableEdges = customizableEdges23;
+            cboOptions.CustomizableEdges = customizableEdges102;
             cboOptions.DrawMode = DrawMode.OwnerDrawFixed;
             cboOptions.DropDownStyle = ComboBoxStyle.DropDownList;
             cboOptions.FocusedColor = Color.FromArgb(94, 148, 255);
@@ -1152,18 +1163,18 @@
             cboOptions.ForeColor = Color.FromArgb(68, 88, 112);
             cboOptions.ItemHeight = 30;
             cboOptions.Items.AddRange(new object[] { "--Lựa chọn--", "Tìm theo mã hs", "Tìm theo mã sv", "Tìm theo trạng thái", "Tìm theo các tiêu chí", " ", " " });
-            cboOptions.Location = new Point(18, 28);
+            cboOptions.Location = new Point(14, 22);
             cboOptions.Margin = new Padding(2);
             cboOptions.Name = "cboOptions";
-            cboOptions.ShadowDecoration.CustomizableEdges = customizableEdges24;
-            cboOptions.Size = new Size(219, 36);
+            cboOptions.ShadowDecoration.CustomizableEdges = customizableEdges103;
+            cboOptions.Size = new Size(176, 36);
             cboOptions.TabIndex = 5;
             cboOptions.SelectedIndexChanged += cboOptions_SelectedIndexChanged;
             // 
             // btnSearch
             // 
             btnSearch.BorderRadius = 10;
-            btnSearch.CustomizableEdges = customizableEdges25;
+            btnSearch.CustomizableEdges = customizableEdges104;
             btnSearch.DisabledState.BorderColor = Color.DarkGray;
             btnSearch.DisabledState.CustomBorderColor = Color.DarkGray;
             btnSearch.DisabledState.FillColor = Color.FromArgb(169, 169, 169);
@@ -1172,11 +1183,11 @@
             btnSearch.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 163);
             btnSearch.ForeColor = Color.White;
             btnSearch.HoverState.ForeColor = Color.Black;
-            btnSearch.Location = new Point(18, 135);
+            btnSearch.Location = new Point(14, 108);
             btnSearch.Margin = new Padding(2);
             btnSearch.Name = "btnSearch";
-            btnSearch.ShadowDecoration.CustomizableEdges = customizableEdges26;
-            btnSearch.Size = new Size(188, 50);
+            btnSearch.ShadowDecoration.CustomizableEdges = customizableEdges105;
+            btnSearch.Size = new Size(150, 40);
             btnSearch.TabIndex = 2;
             btnSearch.Text = "Tìm kiếm";
             btnSearch.Click += btnSearch_Click;
@@ -1187,7 +1198,7 @@
             cboTrangThai.BorderColor = Color.Black;
             cboTrangThai.BorderRadius = 10;
             cboTrangThai.BorderThickness = 0;
-            cboTrangThai.CustomizableEdges = customizableEdges27;
+            cboTrangThai.CustomizableEdges = customizableEdges106;
             cboTrangThai.DrawMode = DrawMode.OwnerDrawFixed;
             cboTrangThai.DropDownStyle = ComboBoxStyle.DropDownList;
             cboTrangThai.FocusedColor = Color.FromArgb(94, 148, 255);
@@ -1196,11 +1207,11 @@
             cboTrangThai.ForeColor = Color.FromArgb(68, 88, 112);
             cboTrangThai.ItemHeight = 30;
             cboTrangThai.Items.AddRange(new object[] { "--Chọn trạng thái--", "Đang học", "Lưu trữ", "", " " });
-            cboTrangThai.Location = new Point(282, 28);
+            cboTrangThai.Location = new Point(226, 22);
             cboTrangThai.Margin = new Padding(2);
             cboTrangThai.Name = "cboTrangThai";
-            cboTrangThai.ShadowDecoration.CustomizableEdges = customizableEdges28;
-            cboTrangThai.Size = new Size(283, 36);
+            cboTrangThai.ShadowDecoration.CustomizableEdges = customizableEdges107;
+            cboTrangThai.Size = new Size(227, 36);
             cboTrangThai.TabIndex = 1;
             cboTrangThai.SelectedIndexChanged += cboTrangThai_SelectedIndexChanged;
             // 
@@ -1210,36 +1221,35 @@
             dgvHoSoSv.AllowUserToDeleteRows = false;
             dgvHoSoSv.AllowUserToResizeColumns = false;
             dgvHoSoSv.AllowUserToResizeRows = false;
-            dataGridViewCellStyle4.BackColor = Color.White;
-            dgvHoSoSv.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle4;
+            dataGridViewCellStyle25.BackColor = Color.White;
+            dgvHoSoSv.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle25;
             dgvHoSoSv.AutoSizeRowsMode = DataGridViewAutoSizeRowsMode.AllCells;
             dgvHoSoSv.BorderStyle = BorderStyle.Fixed3D;
-            dataGridViewCellStyle5.Alignment = DataGridViewContentAlignment.MiddleCenter;
-            dataGridViewCellStyle5.BackColor = Color.MediumSeaGreen;
-            dataGridViewCellStyle5.Font = new Font("Segoe UI", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 163);
-            dataGridViewCellStyle5.ForeColor = Color.White;
-            dataGridViewCellStyle5.SelectionBackColor = SystemColors.Highlight;
-            dataGridViewCellStyle5.SelectionForeColor = SystemColors.HighlightText;
-            dataGridViewCellStyle5.WrapMode = DataGridViewTriState.True;
-            dgvHoSoSv.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle5;
+            dataGridViewCellStyle26.Alignment = DataGridViewContentAlignment.MiddleCenter;
+            dataGridViewCellStyle26.BackColor = Color.MediumSeaGreen;
+            dataGridViewCellStyle26.Font = new Font("Segoe UI", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 163);
+            dataGridViewCellStyle26.ForeColor = Color.White;
+            dataGridViewCellStyle26.SelectionBackColor = SystemColors.Highlight;
+            dataGridViewCellStyle26.SelectionForeColor = SystemColors.HighlightText;
+            dataGridViewCellStyle26.WrapMode = DataGridViewTriState.True;
+            dgvHoSoSv.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle26;
             dgvHoSoSv.ColumnHeadersHeight = 50;
             dgvHoSoSv.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.EnableResizing;
-            dataGridViewCellStyle6.Alignment = DataGridViewContentAlignment.MiddleCenter;
-            dataGridViewCellStyle6.BackColor = Color.White;
-            dataGridViewCellStyle6.Font = new Font("Segoe UI", 9F);
-            dataGridViewCellStyle6.ForeColor = Color.FromArgb(71, 69, 94);
-            dataGridViewCellStyle6.SelectionBackColor = Color.OldLace;
-            dataGridViewCellStyle6.SelectionForeColor = Color.FromArgb(71, 69, 94);
-            dataGridViewCellStyle6.WrapMode = DataGridViewTriState.False;
-            dgvHoSoSv.DefaultCellStyle = dataGridViewCellStyle6;
+            dataGridViewCellStyle27.Alignment = DataGridViewContentAlignment.MiddleCenter;
+            dataGridViewCellStyle27.BackColor = Color.White;
+            dataGridViewCellStyle27.Font = new Font("Segoe UI", 9F);
+            dataGridViewCellStyle27.ForeColor = Color.FromArgb(71, 69, 94);
+            dataGridViewCellStyle27.SelectionBackColor = Color.OldLace;
+            dataGridViewCellStyle27.SelectionForeColor = Color.FromArgb(71, 69, 94);
+            dataGridViewCellStyle27.WrapMode = DataGridViewTriState.False;
+            dgvHoSoSv.DefaultCellStyle = dataGridViewCellStyle27;
             dgvHoSoSv.GridColor = Color.PaleGoldenrod;
-            dgvHoSoSv.Location = new Point(2, 232);
+            dgvHoSoSv.Location = new Point(2, 186);
             dgvHoSoSv.Margin = new Padding(2);
             dgvHoSoSv.Name = "dgvHoSoSv";
             dgvHoSoSv.RowHeadersVisible = false;
             dgvHoSoSv.RowHeadersWidth = 60;
-            dgvHoSoSv.RowTemplate.Height = 29;
-            dgvHoSoSv.Size = new Size(1905, 594);
+            dgvHoSoSv.Size = new Size(1524, 475);
             dgvHoSoSv.TabIndex = 3;
             dgvHoSoSv.ThemeStyle.AlternatingRowsStyle.BackColor = Color.White;
             dgvHoSoSv.ThemeStyle.AlternatingRowsStyle.Font = null;
@@ -1275,7 +1285,7 @@
             tpQuanLiNganhKhoaLop.Location = new Point(4, 64);
             tpQuanLiNganhKhoaLop.Margin = new Padding(2);
             tpQuanLiNganhKhoaLop.Name = "tpQuanLiNganhKhoaLop";
-            tpQuanLiNganhKhoaLop.Size = new Size(1872, 860);
+            tpQuanLiNganhKhoaLop.Size = new Size(1488, 674);
             tpQuanLiNganhKhoaLop.TabIndex = 3;
             tpQuanLiNganhKhoaLop.Text = "Quản lí ngành/khoa/lớp";
             // 
@@ -1286,11 +1296,11 @@
             tcQuanLiNganhKhoaLop.Controls.Add(tpKhoa);
             tcQuanLiNganhKhoaLop.Controls.Add(tpLop);
             tcQuanLiNganhKhoaLop.ItemSize = new Size(206, 100);
-            tcQuanLiNganhKhoaLop.Location = new Point(2, 162);
+            tcQuanLiNganhKhoaLop.Location = new Point(2, 130);
             tcQuanLiNganhKhoaLop.Margin = new Padding(2);
             tcQuanLiNganhKhoaLop.Name = "tcQuanLiNganhKhoaLop";
             tcQuanLiNganhKhoaLop.SelectedIndex = 0;
-            tcQuanLiNganhKhoaLop.Size = new Size(1830, 580);
+            tcQuanLiNganhKhoaLop.Size = new Size(1464, 464);
             tcQuanLiNganhKhoaLop.TabButtonHoverState.BorderColor = Color.Empty;
             tcQuanLiNganhKhoaLop.TabButtonHoverState.FillColor = Color.FromArgb(40, 52, 70);
             tcQuanLiNganhKhoaLop.TabButtonHoverState.Font = new Font("Segoe UI Semibold", 10F);
@@ -1321,7 +1331,7 @@
             tpNganh.Margin = new Padding(2);
             tpNganh.Name = "tpNganh";
             tpNganh.Padding = new Padding(2);
-            tpNganh.Size = new Size(1616, 572);
+            tpNganh.Size = new Size(1250, 456);
             tpNganh.TabIndex = 0;
             tpNganh.Text = "Quản lí ngành";
             tpNganh.UseVisualStyleBackColor = true;
@@ -1333,23 +1343,23 @@
             guna2CustomGradientPanel6.Controls.Add(btnTimKiemNganh);
             guna2CustomGradientPanel6.Controls.Add(cbxTimKiemForNganh);
             guna2CustomGradientPanel6.Controls.Add(cbxFieldSearchNganh);
-            guna2CustomGradientPanel6.CustomizableEdges = customizableEdges16;
+            guna2CustomGradientPanel6.CustomizableEdges = customizableEdges113;
             guna2CustomGradientPanel6.FillColor = Color.Tomato;
-            guna2CustomGradientPanel6.Location = new Point(11, 8);
+            guna2CustomGradientPanel6.Location = new Point(9, 6);
             guna2CustomGradientPanel6.Margin = new Padding(2);
             guna2CustomGradientPanel6.Name = "guna2CustomGradientPanel6";
-            guna2CustomGradientPanel6.ShadowDecoration.CustomizableEdges = customizableEdges15;
-            guna2CustomGradientPanel6.Size = new Size(495, 178);
+            guna2CustomGradientPanel6.ShadowDecoration.CustomizableEdges = customizableEdges114;
+            guna2CustomGradientPanel6.Size = new Size(396, 142);
             guna2CustomGradientPanel6.TabIndex = 9;
             // 
             // label2
             // 
             label2.AutoSize = true;
             label2.Font = new Font("Segoe UI", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 163);
-            label2.Location = new Point(9, 0);
+            label2.Location = new Point(7, 0);
             label2.Margin = new Padding(2, 0, 2, 0);
             label2.Name = "label2";
-            label2.Size = new Size(104, 30);
+            label2.Size = new Size(86, 23);
             label2.TabIndex = 4;
             label2.Text = "Tìm kiếm";
             // 
@@ -1357,7 +1367,7 @@
             // 
             btnLamMoiNganh.BackColor = Color.Transparent;
             btnLamMoiNganh.BorderRadius = 20;
-            btnLamMoiNganh.CustomizableEdges = customizableEdges14;
+            btnLamMoiNganh.CustomizableEdges = customizableEdges109;
             btnLamMoiNganh.DisabledState.BorderColor = Color.DarkGray;
             btnLamMoiNganh.DisabledState.CustomBorderColor = Color.DarkGray;
             btnLamMoiNganh.DisabledState.FillColor = Color.FromArgb(169, 169, 169);
@@ -1365,15 +1375,14 @@
             btnLamMoiNganh.FillColor = Color.Chocolate;
             btnLamMoiNganh.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btnLamMoiNganh.ForeColor = Color.White;
-            btnLamMoiNganh.Location = new Point(234, 106);
-            btnLamMoiNganh.Margin = new Padding(4);
+            btnLamMoiNganh.Location = new Point(187, 85);
             btnLamMoiNganh.Name = "btnLamMoiNganh";
             btnLamMoiNganh.ShadowDecoration.BorderRadius = 25;
             btnLamMoiNganh.ShadowDecoration.Color = Color.DimGray;
-            btnLamMoiNganh.ShadowDecoration.CustomizableEdges = customizableEdges17;
+            btnLamMoiNganh.ShadowDecoration.CustomizableEdges = customizableEdges110;
             btnLamMoiNganh.ShadowDecoration.Depth = 15;
             btnLamMoiNganh.ShadowDecoration.Enabled = true;
-            btnLamMoiNganh.Size = new Size(160, 55);
+            btnLamMoiNganh.Size = new Size(128, 44);
             btnLamMoiNganh.TabIndex = 3;
             btnLamMoiNganh.Text = "Làm mới";
             btnLamMoiNganh.Click += btnLamMoiNganh_Click;
@@ -1382,7 +1391,7 @@
             // 
             btnTimKiemNganh.BackColor = Color.Transparent;
             btnTimKiemNganh.BorderRadius = 20;
-            btnTimKiemNganh.CustomizableEdges = customizableEdges18;
+            btnTimKiemNganh.CustomizableEdges = customizableEdges111;
             btnTimKiemNganh.DisabledState.BorderColor = Color.DarkGray;
             btnTimKiemNganh.DisabledState.CustomBorderColor = Color.DarkGray;
             btnTimKiemNganh.DisabledState.FillColor = Color.FromArgb(169, 169, 169);
@@ -1390,15 +1399,14 @@
             btnTimKiemNganh.FillColor = Color.Olive;
             btnTimKiemNganh.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btnTimKiemNganh.ForeColor = Color.White;
-            btnTimKiemNganh.Location = new Point(31, 106);
-            btnTimKiemNganh.Margin = new Padding(4);
+            btnTimKiemNganh.Location = new Point(25, 85);
             btnTimKiemNganh.Name = "btnTimKiemNganh";
             btnTimKiemNganh.ShadowDecoration.BorderRadius = 25;
             btnTimKiemNganh.ShadowDecoration.Color = Color.DimGray;
-            btnTimKiemNganh.ShadowDecoration.CustomizableEdges = customizableEdges15;
+            btnTimKiemNganh.ShadowDecoration.CustomizableEdges = customizableEdges112;
             btnTimKiemNganh.ShadowDecoration.Depth = 15;
             btnTimKiemNganh.ShadowDecoration.Enabled = true;
-            btnTimKiemNganh.Size = new Size(160, 55);
+            btnTimKiemNganh.Size = new Size(128, 44);
             btnTimKiemNganh.TabIndex = 2;
             btnTimKiemNganh.Text = "Tìm kiếm";
             btnTimKiemNganh.Click += btnTimKiemNganh_Click;
@@ -1406,20 +1414,18 @@
             // cbxTimKiemForNganh
             // 
             cbxTimKiemForNganh.FormattingEnabled = true;
-            cbxTimKiemForNganh.Location = new Point(152, 42);
-            cbxTimKiemForNganh.Margin = new Padding(4);
+            cbxTimKiemForNganh.Location = new Point(122, 34);
             cbxTimKiemForNganh.Name = "cbxTimKiemForNganh";
-            cbxTimKiemForNganh.Size = new Size(328, 33);
+            cbxTimKiemForNganh.Size = new Size(263, 28);
             cbxTimKiemForNganh.TabIndex = 1;
             // 
             // cbxFieldSearchNganh
             // 
             cbxFieldSearchNganh.FormattingEnabled = true;
             cbxFieldSearchNganh.Items.AddRange(new object[] { "Mã ngành", "Tên ngành", "Khoa" });
-            cbxFieldSearchNganh.Location = new Point(9, 42);
-            cbxFieldSearchNganh.Margin = new Padding(4);
+            cbxFieldSearchNganh.Location = new Point(7, 34);
             cbxFieldSearchNganh.Name = "cbxFieldSearchNganh";
-            cbxFieldSearchNganh.Size = new Size(123, 33);
+            cbxFieldSearchNganh.Size = new Size(99, 28);
             cbxFieldSearchNganh.TabIndex = 0;
             cbxFieldSearchNganh.SelectedIndexChanged += comboBox1_SelectedIndexChanged;
             // 
@@ -1436,29 +1442,29 @@
             guna2CustomGradientPanel5.Controls.Add(label12);
             guna2CustomGradientPanel5.Controls.Add(txtMaNganh);
             guna2CustomGradientPanel5.Controls.Add(label10);
-            guna2CustomGradientPanel5.CustomizableEdges = customizableEdges31;
+            guna2CustomGradientPanel5.CustomizableEdges = customizableEdges126;
             guna2CustomGradientPanel5.FillColor4 = Color.Turquoise;
-            guna2CustomGradientPanel5.Location = new Point(11, 209);
+            guna2CustomGradientPanel5.Location = new Point(9, 167);
             guna2CustomGradientPanel5.Margin = new Padding(2);
             guna2CustomGradientPanel5.Name = "guna2CustomGradientPanel5";
-            guna2CustomGradientPanel5.ShadowDecoration.CustomizableEdges = customizableEdges32;
-            guna2CustomGradientPanel5.Size = new Size(495, 348);
+            guna2CustomGradientPanel5.ShadowDecoration.CustomizableEdges = customizableEdges127;
+            guna2CustomGradientPanel5.Size = new Size(396, 278);
             guna2CustomGradientPanel5.TabIndex = 8;
             // 
             // cbxDsKhoa
             // 
             cbxDsKhoa.FormattingEnabled = true;
-            cbxDsKhoa.Location = new Point(121, 148);
+            cbxDsKhoa.Location = new Point(97, 118);
             cbxDsKhoa.Margin = new Padding(2);
             cbxDsKhoa.Name = "cbxDsKhoa";
-            cbxDsKhoa.Size = new Size(216, 33);
+            cbxDsKhoa.Size = new Size(174, 28);
             cbxDsKhoa.TabIndex = 11;
             // 
             // btnRefreshTxtKhoa
             // 
             btnRefreshTxtKhoa.BackColor = Color.Transparent;
             btnRefreshTxtKhoa.BorderRadius = 15;
-            btnRefreshTxtKhoa.CustomizableEdges = customizableEdges19;
+            btnRefreshTxtKhoa.CustomizableEdges = customizableEdges115;
             btnRefreshTxtKhoa.DisabledState.BorderColor = Color.DarkGray;
             btnRefreshTxtKhoa.DisabledState.CustomBorderColor = Color.DarkGray;
             btnRefreshTxtKhoa.DisabledState.FillColor = Color.FromArgb(169, 169, 169);
@@ -1466,15 +1472,15 @@
             btnRefreshTxtKhoa.FillColor = Color.Crimson;
             btnRefreshTxtKhoa.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btnRefreshTxtKhoa.ForeColor = Color.White;
-            btnRefreshTxtKhoa.Location = new Point(290, 282);
+            btnRefreshTxtKhoa.Location = new Point(232, 226);
             btnRefreshTxtKhoa.Margin = new Padding(2);
             btnRefreshTxtKhoa.Name = "btnRefreshTxtKhoa";
             btnRefreshTxtKhoa.ShadowDecoration.BorderRadius = 25;
             btnRefreshTxtKhoa.ShadowDecoration.Color = Color.DarkGray;
-            btnRefreshTxtKhoa.ShadowDecoration.CustomizableEdges = customizableEdges20;
+            btnRefreshTxtKhoa.ShadowDecoration.CustomizableEdges = customizableEdges116;
             btnRefreshTxtKhoa.ShadowDecoration.Depth = 15;
             btnRefreshTxtKhoa.ShadowDecoration.Enabled = true;
-            btnRefreshTxtKhoa.Size = new Size(161, 55);
+            btnRefreshTxtKhoa.Size = new Size(129, 44);
             btnRefreshTxtKhoa.TabIndex = 10;
             btnRefreshTxtKhoa.Text = "Hủy";
             btnRefreshTxtKhoa.Click += btnRefreshTxtKhoa_Click;
@@ -1483,7 +1489,7 @@
             // 
             btnXoaNganh.BackColor = Color.Transparent;
             btnXoaNganh.BorderRadius = 15;
-            btnXoaNganh.CustomizableEdges = customizableEdges21;
+            btnXoaNganh.CustomizableEdges = customizableEdges117;
             btnXoaNganh.DisabledState.BorderColor = Color.DarkGray;
             btnXoaNganh.DisabledState.CustomBorderColor = Color.DarkGray;
             btnXoaNganh.DisabledState.FillColor = Color.FromArgb(169, 169, 169);
@@ -1491,15 +1497,15 @@
             btnXoaNganh.FillColor = Color.MediumBlue;
             btnXoaNganh.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btnXoaNganh.ForeColor = Color.White;
-            btnXoaNganh.Location = new Point(28, 282);
+            btnXoaNganh.Location = new Point(22, 226);
             btnXoaNganh.Margin = new Padding(2);
             btnXoaNganh.Name = "btnXoaNganh";
             btnXoaNganh.ShadowDecoration.BorderRadius = 25;
             btnXoaNganh.ShadowDecoration.Color = Color.DimGray;
-            btnXoaNganh.ShadowDecoration.CustomizableEdges = customizableEdges22;
+            btnXoaNganh.ShadowDecoration.CustomizableEdges = customizableEdges118;
             btnXoaNganh.ShadowDecoration.Depth = 20;
             btnXoaNganh.ShadowDecoration.Enabled = true;
-            btnXoaNganh.Size = new Size(161, 55);
+            btnXoaNganh.Size = new Size(129, 44);
             btnXoaNganh.TabIndex = 9;
             btnXoaNganh.Text = "Xóa";
             btnXoaNganh.Click += btnXoaNganh_Click;
@@ -1507,10 +1513,10 @@
             // label11
             // 
             label11.Font = new Font("Segoe UI", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 163);
-            label11.Location = new Point(6, -2);
+            label11.Location = new Point(5, -2);
             label11.Margin = new Padding(2, 0, 2, 0);
             label11.Name = "label11";
-            label11.Size = new Size(119, 46);
+            label11.Size = new Size(95, 37);
             label11.TabIndex = 2;
             label11.Text = "Chức năng";
             // 
@@ -1518,7 +1524,7 @@
             // 
             btnSuaNganh.BackColor = Color.Transparent;
             btnSuaNganh.BorderRadius = 15;
-            btnSuaNganh.CustomizableEdges = customizableEdges23;
+            btnSuaNganh.CustomizableEdges = customizableEdges119;
             btnSuaNganh.DisabledState.BorderColor = Color.DarkGray;
             btnSuaNganh.DisabledState.CustomBorderColor = Color.DarkGray;
             btnSuaNganh.DisabledState.FillColor = Color.FromArgb(169, 169, 169);
@@ -1526,14 +1532,14 @@
             btnSuaNganh.FillColor = Color.DarkSlateGray;
             btnSuaNganh.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btnSuaNganh.ForeColor = Color.White;
-            btnSuaNganh.Location = new Point(290, 204);
+            btnSuaNganh.Location = new Point(232, 163);
             btnSuaNganh.Margin = new Padding(2);
             btnSuaNganh.Name = "btnSuaNganh";
             btnSuaNganh.ShadowDecoration.BorderRadius = 25;
             btnSuaNganh.ShadowDecoration.Color = Color.DimGray;
-            btnSuaNganh.ShadowDecoration.CustomizableEdges = customizableEdges24;
+            btnSuaNganh.ShadowDecoration.CustomizableEdges = customizableEdges120;
             btnSuaNganh.ShadowDecoration.Enabled = true;
-            btnSuaNganh.Size = new Size(161, 55);
+            btnSuaNganh.Size = new Size(129, 44);
             btnSuaNganh.TabIndex = 8;
             btnSuaNganh.Text = "Sửa";
             btnSuaNganh.Click += btnSuaNganh_Click;
@@ -1542,7 +1548,7 @@
             // 
             btnThemNganh.BackColor = Color.Transparent;
             btnThemNganh.BorderRadius = 15;
-            btnThemNganh.CustomizableEdges = customizableEdges25;
+            btnThemNganh.CustomizableEdges = customizableEdges121;
             btnThemNganh.DisabledState.BorderColor = Color.DarkGray;
             btnThemNganh.DisabledState.CustomBorderColor = Color.DarkGray;
             btnThemNganh.DisabledState.FillColor = Color.FromArgb(169, 169, 169);
@@ -1550,32 +1556,32 @@
             btnThemNganh.FillColor = Color.Peru;
             btnThemNganh.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btnThemNganh.ForeColor = Color.White;
-            btnThemNganh.Location = new Point(28, 204);
+            btnThemNganh.Location = new Point(22, 163);
             btnThemNganh.Margin = new Padding(2);
             btnThemNganh.Name = "btnThemNganh";
             btnThemNganh.ShadowDecoration.BorderRadius = 27;
             btnThemNganh.ShadowDecoration.Color = Color.DimGray;
-            btnThemNganh.ShadowDecoration.CustomizableEdges = customizableEdges26;
+            btnThemNganh.ShadowDecoration.CustomizableEdges = customizableEdges122;
             btnThemNganh.ShadowDecoration.Depth = 15;
             btnThemNganh.ShadowDecoration.Enabled = true;
-            btnThemNganh.Size = new Size(161, 55);
+            btnThemNganh.Size = new Size(129, 44);
             btnThemNganh.TabIndex = 7;
             btnThemNganh.Text = "Thêm";
             btnThemNganh.Click += btnThemNganh_Click;
             // 
             // label13
             // 
-            label13.Location = new Point(6, 151);
+            label13.Location = new Point(5, 121);
             label13.Margin = new Padding(2, 0, 2, 0);
             label13.Name = "label13";
-            label13.Size = new Size(69, 26);
+            label13.Size = new Size(55, 21);
             label13.TabIndex = 5;
             label13.Text = "Khoa:";
             // 
             // txtTenNganh
             // 
             txtTenNganh.BorderColor = Color.FromArgb(0, 64, 0);
-            txtTenNganh.CustomizableEdges = customizableEdges27;
+            txtTenNganh.CustomizableEdges = customizableEdges123;
             txtTenNganh.DefaultText = "";
             txtTenNganh.DisabledState.BorderColor = Color.FromArgb(208, 208, 208);
             txtTenNganh.DisabledState.FillColor = Color.FromArgb(226, 226, 226);
@@ -1584,28 +1590,28 @@
             txtTenNganh.FocusedState.BorderColor = Color.FromArgb(94, 148, 255);
             txtTenNganh.Font = new Font("Segoe UI", 9F);
             txtTenNganh.HoverState.BorderColor = Color.FromArgb(94, 148, 255);
-            txtTenNganh.Location = new Point(119, 94);
-            txtTenNganh.Margin = new Padding(4, 5, 4, 5);
+            txtTenNganh.Location = new Point(95, 75);
+            txtTenNganh.Margin = new Padding(3, 4, 3, 4);
             txtTenNganh.Name = "txtTenNganh";
             txtTenNganh.PlaceholderText = "";
             txtTenNganh.SelectedText = "";
-            txtTenNganh.ShadowDecoration.CustomizableEdges = customizableEdges28;
-            txtTenNganh.Size = new Size(331, 38);
+            txtTenNganh.ShadowDecoration.CustomizableEdges = customizableEdges124;
+            txtTenNganh.Size = new Size(265, 30);
             txtTenNganh.TabIndex = 4;
             // 
             // label12
             // 
-            label12.Location = new Point(2, 104);
+            label12.Location = new Point(2, 83);
             label12.Margin = new Padding(2, 0, 2, 0);
             label12.Name = "label12";
-            label12.Size = new Size(112, 28);
+            label12.Size = new Size(90, 22);
             label12.TabIndex = 3;
             label12.Text = "Tên ngành:";
             // 
             // txtMaNganh
             // 
             txtMaNganh.BorderColor = Color.FromArgb(0, 64, 0);
-            txtMaNganh.CustomizableEdges = customizableEdges29;
+            txtMaNganh.CustomizableEdges = customizableEdges108;
             txtMaNganh.DefaultText = "";
             txtMaNganh.DisabledState.BorderColor = Color.FromArgb(208, 208, 208);
             txtMaNganh.DisabledState.FillColor = Color.FromArgb(226, 226, 226);
@@ -1615,55 +1621,56 @@
             txtMaNganh.FocusedState.BorderColor = Color.FromArgb(94, 148, 255);
             txtMaNganh.Font = new Font("Segoe UI", 9F);
             txtMaNganh.HoverState.BorderColor = Color.FromArgb(94, 148, 255);
-            txtMaNganh.Location = new Point(119, 44);
-            txtMaNganh.Margin = new Padding(4, 5, 4, 5);
+            txtMaNganh.Location = new Point(95, 35);
+            txtMaNganh.Margin = new Padding(3, 4, 3, 4);
             txtMaNganh.Name = "txtMaNganh";
             txtMaNganh.PlaceholderText = "";
             txtMaNganh.SelectedText = "";
-            txtMaNganh.ShadowDecoration.CustomizableEdges = customizableEdges30;
-            txtMaNganh.Size = new Size(332, 38);
+            txtMaNganh.ShadowDecoration.CustomizableEdges = customizableEdges125;
+            txtMaNganh.Size = new Size(266, 30);
             txtMaNganh.TabIndex = 1;
             // 
             // label10
             // 
-            label10.Location = new Point(2, 44);
+            label10.Location = new Point(2, 35);
             label10.Margin = new Padding(2, 0, 2, 0);
             label10.Name = "label10";
-            label10.Size = new Size(98, 38);
+            label10.Size = new Size(78, 30);
             label10.TabIndex = 0;
             label10.Text = "Mã ngành:";
             // 
             // dgvNganh
             // 
-            dataGridViewCellStyle7.BackColor = Color.White;
-            dgvNganh.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle7;
+            dataGridViewCellStyle28.BackColor = Color.White;
+            dgvNganh.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle28;
             dgvNganh.AutoSizeRowsMode = DataGridViewAutoSizeRowsMode.AllCells;
             dgvNganh.BorderStyle = BorderStyle.FixedSingle;
-            dataGridViewCellStyle8.Alignment = DataGridViewContentAlignment.MiddleCenter;
-            dataGridViewCellStyle8.BackColor = Color.DodgerBlue;
-            dataGridViewCellStyle8.Font = new Font("Segoe UI", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 163);
-            dataGridViewCellStyle8.ForeColor = Color.White;
-            dataGridViewCellStyle8.SelectionBackColor = SystemColors.Highlight;
-            dataGridViewCellStyle8.SelectionForeColor = SystemColors.HighlightText;
-            dataGridViewCellStyle8.WrapMode = DataGridViewTriState.True;
-            dgvNganh.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle8;
+            dataGridViewCellStyle29.Alignment = DataGridViewContentAlignment.MiddleCenter;
+            dataGridViewCellStyle29.BackColor = Color.DodgerBlue;
+            dataGridViewCellStyle29.Font = new Font("Segoe UI", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 163);
+            dataGridViewCellStyle29.ForeColor = Color.White;
+            dataGridViewCellStyle29.SelectionBackColor = SystemColors.Highlight;
+            dataGridViewCellStyle29.SelectionForeColor = SystemColors.HighlightText;
+            dataGridViewCellStyle29.WrapMode = DataGridViewTriState.True;
+            dgvNganh.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle29;
             dgvNganh.ColumnHeadersHeight = 52;
             dgvNganh.Columns.AddRange(new DataGridViewColumn[] { maNganhCol, TenNganhCol, KhoaCol, SoLopInNganhCol });
-            dataGridViewCellStyle9.Alignment = DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle9.BackColor = Color.White;
-            dataGridViewCellStyle9.Font = new Font("Segoe UI", 9F);
-            dataGridViewCellStyle9.ForeColor = Color.FromArgb(71, 69, 94);
-            dataGridViewCellStyle9.SelectionBackColor = Color.FromArgb(231, 229, 255);
-            dataGridViewCellStyle9.SelectionForeColor = Color.FromArgb(71, 69, 94);
-            dataGridViewCellStyle9.WrapMode = DataGridViewTriState.False;
-            dgvNganh.DefaultCellStyle = dataGridViewCellStyle9;
+            dataGridViewCellStyle30.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle30.BackColor = Color.White;
+            dataGridViewCellStyle30.Font = new Font("Segoe UI", 9F);
+            dataGridViewCellStyle30.ForeColor = Color.FromArgb(71, 69, 94);
+            dataGridViewCellStyle30.SelectionBackColor = Color.FromArgb(231, 229, 255);
+            dataGridViewCellStyle30.SelectionForeColor = Color.FromArgb(71, 69, 94);
+            dataGridViewCellStyle30.WrapMode = DataGridViewTriState.False;
+            dgvNganh.DefaultCellStyle = dataGridViewCellStyle30;
             dgvNganh.GridColor = Color.FromArgb(231, 229, 255);
-            dgvNganh.Location = new Point(558, 22);
+            dgvNganh.Location = new Point(446, 18);
             dgvNganh.Margin = new Padding(2);
             dgvNganh.Name = "dgvNganh";
             dgvNganh.RowHeadersVisible = false;
             dgvNganh.RowHeadersWidth = 62;
-            dgvNganh.Size = new Size(986, 534);
+            dgvNganh.RowTemplate.Height = 33;
+            dgvNganh.Size = new Size(789, 427);
             dgvNganh.TabIndex = 7;
             dgvNganh.ThemeStyle.AlternatingRowsStyle.BackColor = Color.White;
             dgvNganh.ThemeStyle.AlternatingRowsStyle.Font = null;
@@ -1722,7 +1729,7 @@
             tpKhoa.Margin = new Padding(2);
             tpKhoa.Name = "tpKhoa";
             tpKhoa.Padding = new Padding(2);
-            tpKhoa.Size = new Size(1616, 572);
+            tpKhoa.Size = new Size(1250, 456);
             tpKhoa.TabIndex = 1;
             tpKhoa.Text = "Quản lí khoa";
             tpKhoa.UseVisualStyleBackColor = true;
@@ -1734,23 +1741,22 @@
             guna2CustomGradientPanel14.Controls.Add(btnLamMoiKhoa);
             guna2CustomGradientPanel14.Controls.Add(cbxTimKiemForKhoa);
             guna2CustomGradientPanel14.Controls.Add(btnTimKiemKhoa);
-            guna2CustomGradientPanel14.CustomizableEdges = customizableEdges37;
+            guna2CustomGradientPanel14.CustomizableEdges = customizableEdges132;
             guna2CustomGradientPanel14.FillColor = Color.Blue;
-            guna2CustomGradientPanel14.Location = new Point(22, 18);
-            guna2CustomGradientPanel14.Margin = new Padding(4);
+            guna2CustomGradientPanel14.Location = new Point(18, 14);
             guna2CustomGradientPanel14.Name = "guna2CustomGradientPanel14";
-            guna2CustomGradientPanel14.ShadowDecoration.CustomizableEdges = customizableEdges38;
-            guna2CustomGradientPanel14.Size = new Size(468, 206);
+            guna2CustomGradientPanel14.ShadowDecoration.CustomizableEdges = customizableEdges133;
+            guna2CustomGradientPanel14.Size = new Size(374, 165);
             guna2CustomGradientPanel14.TabIndex = 11;
             // 
             // label6
             // 
             label6.AutoSize = true;
             label6.Font = new Font("Segoe UI", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 163);
-            label6.Location = new Point(15, 0);
+            label6.Location = new Point(12, 0);
             label6.Margin = new Padding(2, 0, 2, 0);
             label6.Name = "label6";
-            label6.Size = new Size(104, 30);
+            label6.Size = new Size(86, 23);
             label6.TabIndex = 4;
             label6.Text = "Tìm kiếm";
             // 
@@ -1758,10 +1764,9 @@
             // 
             cbxFieldSearchKhoa.FormattingEnabled = true;
             cbxFieldSearchKhoa.Items.AddRange(new object[] { "Mã khoa", "Tên khoa" });
-            cbxFieldSearchKhoa.Location = new Point(10, 52);
-            cbxFieldSearchKhoa.Margin = new Padding(4);
+            cbxFieldSearchKhoa.Location = new Point(8, 42);
             cbxFieldSearchKhoa.Name = "cbxFieldSearchKhoa";
-            cbxFieldSearchKhoa.Size = new Size(142, 33);
+            cbxFieldSearchKhoa.Size = new Size(114, 28);
             cbxFieldSearchKhoa.TabIndex = 0;
             cbxFieldSearchKhoa.SelectedIndexChanged += comboBox3_SelectedIndexChanged;
             // 
@@ -1769,7 +1774,7 @@
             // 
             btnLamMoiKhoa.BackColor = Color.Transparent;
             btnLamMoiKhoa.BorderRadius = 20;
-            btnLamMoiKhoa.CustomizableEdges = customizableEdges33;
+            btnLamMoiKhoa.CustomizableEdges = customizableEdges128;
             btnLamMoiKhoa.DisabledState.BorderColor = Color.DarkGray;
             btnLamMoiKhoa.DisabledState.CustomBorderColor = Color.DarkGray;
             btnLamMoiKhoa.DisabledState.FillColor = Color.FromArgb(169, 169, 169);
@@ -1777,15 +1782,14 @@
             btnLamMoiKhoa.FillColor = Color.DimGray;
             btnLamMoiKhoa.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btnLamMoiKhoa.ForeColor = Color.White;
-            btnLamMoiKhoa.Location = new Point(250, 118);
-            btnLamMoiKhoa.Margin = new Padding(4);
+            btnLamMoiKhoa.Location = new Point(200, 94);
             btnLamMoiKhoa.Name = "btnLamMoiKhoa";
             btnLamMoiKhoa.ShadowDecoration.BorderRadius = 25;
             btnLamMoiKhoa.ShadowDecoration.Color = Color.White;
-            btnLamMoiKhoa.ShadowDecoration.CustomizableEdges = customizableEdges34;
+            btnLamMoiKhoa.ShadowDecoration.CustomizableEdges = customizableEdges129;
             btnLamMoiKhoa.ShadowDecoration.Depth = 15;
             btnLamMoiKhoa.ShadowDecoration.Enabled = true;
-            btnLamMoiKhoa.Size = new Size(142, 62);
+            btnLamMoiKhoa.Size = new Size(114, 50);
             btnLamMoiKhoa.TabIndex = 3;
             btnLamMoiKhoa.Text = "Làm mới";
             btnLamMoiKhoa.Click += btnLamMoiKhoa_Click;
@@ -1793,17 +1797,16 @@
             // cbxTimKiemForKhoa
             // 
             cbxTimKiemForKhoa.FormattingEnabled = true;
-            cbxTimKiemForKhoa.Location = new Point(161, 52);
-            cbxTimKiemForKhoa.Margin = new Padding(4);
+            cbxTimKiemForKhoa.Location = new Point(129, 42);
             cbxTimKiemForKhoa.Name = "cbxTimKiemForKhoa";
-            cbxTimKiemForKhoa.Size = new Size(296, 33);
+            cbxTimKiemForKhoa.Size = new Size(238, 28);
             cbxTimKiemForKhoa.TabIndex = 1;
             // 
             // btnTimKiemKhoa
             // 
             btnTimKiemKhoa.BackColor = Color.Transparent;
             btnTimKiemKhoa.BorderRadius = 20;
-            btnTimKiemKhoa.CustomizableEdges = customizableEdges35;
+            btnTimKiemKhoa.CustomizableEdges = customizableEdges130;
             btnTimKiemKhoa.DisabledState.BorderColor = Color.DarkGray;
             btnTimKiemKhoa.DisabledState.CustomBorderColor = Color.DarkGray;
             btnTimKiemKhoa.DisabledState.FillColor = Color.FromArgb(169, 169, 169);
@@ -1811,15 +1814,14 @@
             btnTimKiemKhoa.FillColor = Color.DarkCyan;
             btnTimKiemKhoa.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btnTimKiemKhoa.ForeColor = Color.White;
-            btnTimKiemKhoa.Location = new Point(15, 118);
-            btnTimKiemKhoa.Margin = new Padding(4);
+            btnTimKiemKhoa.Location = new Point(12, 94);
             btnTimKiemKhoa.Name = "btnTimKiemKhoa";
             btnTimKiemKhoa.ShadowDecoration.BorderRadius = 25;
             btnTimKiemKhoa.ShadowDecoration.Color = Color.DarkGray;
-            btnTimKiemKhoa.ShadowDecoration.CustomizableEdges = customizableEdges36;
+            btnTimKiemKhoa.ShadowDecoration.CustomizableEdges = customizableEdges131;
             btnTimKiemKhoa.ShadowDecoration.Depth = 15;
             btnTimKiemKhoa.ShadowDecoration.Enabled = true;
-            btnTimKiemKhoa.Size = new Size(156, 62);
+            btnTimKiemKhoa.Size = new Size(125, 50);
             btnTimKiemKhoa.TabIndex = 2;
             btnTimKiemKhoa.Text = "Tìm kiếm";
             // 
@@ -1834,13 +1836,13 @@
             guna2CustomGradientPanel7.Controls.Add(label16);
             guna2CustomGradientPanel7.Controls.Add(txtMaKhoa);
             guna2CustomGradientPanel7.Controls.Add(label17);
-            guna2CustomGradientPanel7.CustomizableEdges = customizableEdges43;
+            guna2CustomGradientPanel7.CustomizableEdges = customizableEdges138;
             guna2CustomGradientPanel7.FillColor4 = Color.Fuchsia;
-            guna2CustomGradientPanel7.Location = new Point(18, 268);
+            guna2CustomGradientPanel7.Location = new Point(14, 214);
             guna2CustomGradientPanel7.Margin = new Padding(2);
             guna2CustomGradientPanel7.Name = "guna2CustomGradientPanel7";
-            guna2CustomGradientPanel7.ShadowDecoration.CustomizableEdges = customizableEdges44;
-            guna2CustomGradientPanel7.Size = new Size(472, 256);
+            guna2CustomGradientPanel7.ShadowDecoration.CustomizableEdges = customizableEdges139;
+            guna2CustomGradientPanel7.Size = new Size(378, 205);
             guna2CustomGradientPanel7.TabIndex = 10;
             // 
             // btnXoaKhoa
@@ -1848,10 +1850,9 @@
             btnXoaKhoa.IconChar = FontAwesome.Sharp.IconChar.None;
             btnXoaKhoa.IconColor = Color.Black;
             btnXoaKhoa.IconFont = FontAwesome.Sharp.IconFont.Auto;
-            btnXoaKhoa.Location = new Point(318, 176);
-            btnXoaKhoa.Margin = new Padding(4);
+            btnXoaKhoa.Location = new Point(254, 141);
             btnXoaKhoa.Name = "btnXoaKhoa";
-            btnXoaKhoa.Size = new Size(118, 50);
+            btnXoaKhoa.Size = new Size(94, 40);
             btnXoaKhoa.TabIndex = 7;
             btnXoaKhoa.Text = "Xóa";
             btnXoaKhoa.UseVisualStyleBackColor = true;
@@ -1862,10 +1863,9 @@
             btnSua.IconChar = FontAwesome.Sharp.IconChar.None;
             btnSua.IconColor = Color.Black;
             btnSua.IconFont = FontAwesome.Sharp.IconFont.Auto;
-            btnSua.Location = new Point(165, 176);
-            btnSua.Margin = new Padding(4);
+            btnSua.Location = new Point(132, 141);
             btnSua.Name = "btnSua";
-            btnSua.Size = new Size(118, 50);
+            btnSua.Size = new Size(94, 40);
             btnSua.TabIndex = 6;
             btnSua.Text = "Sửa";
             btnSua.UseVisualStyleBackColor = true;
@@ -1876,10 +1876,9 @@
             btnThem.IconChar = FontAwesome.Sharp.IconChar.None;
             btnThem.IconColor = Color.Black;
             btnThem.IconFont = FontAwesome.Sharp.IconFont.Auto;
-            btnThem.Location = new Point(19, 176);
-            btnThem.Margin = new Padding(4);
+            btnThem.Location = new Point(15, 141);
             btnThem.Name = "btnThem";
-            btnThem.Size = new Size(118, 50);
+            btnThem.Size = new Size(94, 40);
             btnThem.TabIndex = 5;
             btnThem.Text = "Thêm";
             btnThem.UseVisualStyleBackColor = true;
@@ -1888,7 +1887,7 @@
             // txtTenKhoa
             // 
             txtTenKhoa.BorderColor = Color.FromArgb(0, 64, 0);
-            txtTenKhoa.CustomizableEdges = customizableEdges39;
+            txtTenKhoa.CustomizableEdges = customizableEdges134;
             txtTenKhoa.DefaultText = "";
             txtTenKhoa.DisabledState.BorderColor = Color.FromArgb(208, 208, 208);
             txtTenKhoa.DisabledState.FillColor = Color.FromArgb(226, 226, 226);
@@ -1897,21 +1896,21 @@
             txtTenKhoa.FocusedState.BorderColor = Color.FromArgb(94, 148, 255);
             txtTenKhoa.Font = new Font("Segoe UI", 9F);
             txtTenKhoa.HoverState.BorderColor = Color.FromArgb(94, 148, 255);
-            txtTenKhoa.Location = new Point(108, 92);
-            txtTenKhoa.Margin = new Padding(4, 5, 4, 5);
+            txtTenKhoa.Location = new Point(86, 74);
+            txtTenKhoa.Margin = new Padding(3, 4, 3, 4);
             txtTenKhoa.Name = "txtTenKhoa";
             txtTenKhoa.PlaceholderText = "";
             txtTenKhoa.SelectedText = "";
-            txtTenKhoa.ShadowDecoration.CustomizableEdges = customizableEdges40;
-            txtTenKhoa.Size = new Size(331, 40);
+            txtTenKhoa.ShadowDecoration.CustomizableEdges = customizableEdges135;
+            txtTenKhoa.Size = new Size(265, 32);
             txtTenKhoa.TabIndex = 4;
             // 
             // label15
             // 
-            label15.Location = new Point(2, 104);
+            label15.Location = new Point(2, 83);
             label15.Margin = new Padding(2, 0, 2, 0);
             label15.Name = "label15";
-            label15.Size = new Size(98, 28);
+            label15.Size = new Size(78, 22);
             label15.TabIndex = 3;
             label15.Text = "Tên khoa:";
             // 
@@ -1919,17 +1918,17 @@
             // 
             label16.AutoSize = true;
             label16.Font = new Font("Segoe UI", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 163);
-            label16.Location = new Point(15, 0);
+            label16.Location = new Point(12, 0);
             label16.Margin = new Padding(2, 0, 2, 0);
             label16.Name = "label16";
-            label16.Size = new Size(119, 30);
+            label16.Size = new Size(95, 23);
             label16.TabIndex = 2;
             label16.Text = "Chức năng";
             // 
             // txtMaKhoa
             // 
             txtMaKhoa.BorderColor = Color.FromArgb(0, 64, 0);
-            txtMaKhoa.CustomizableEdges = customizableEdges41;
+            txtMaKhoa.CustomizableEdges = customizableEdges136;
             txtMaKhoa.DefaultText = "";
             txtMaKhoa.DisabledState.BorderColor = Color.FromArgb(208, 208, 208);
             txtMaKhoa.DisabledState.FillColor = Color.FromArgb(226, 226, 226);
@@ -1939,56 +1938,57 @@
             txtMaKhoa.FocusedState.BorderColor = Color.FromArgb(94, 148, 255);
             txtMaKhoa.Font = new Font("Segoe UI", 9F);
             txtMaKhoa.HoverState.BorderColor = Color.FromArgb(94, 148, 255);
-            txtMaKhoa.Location = new Point(108, 44);
-            txtMaKhoa.Margin = new Padding(4, 5, 4, 5);
+            txtMaKhoa.Location = new Point(86, 35);
+            txtMaKhoa.Margin = new Padding(3, 4, 3, 4);
             txtMaKhoa.Name = "txtMaKhoa";
             txtMaKhoa.PlaceholderText = "";
             txtMaKhoa.SelectedText = "";
-            txtMaKhoa.ShadowDecoration.CustomizableEdges = customizableEdges42;
-            txtMaKhoa.Size = new Size(332, 38);
+            txtMaKhoa.ShadowDecoration.CustomizableEdges = customizableEdges137;
+            txtMaKhoa.Size = new Size(266, 30);
             txtMaKhoa.TabIndex = 1;
             // 
             // label17
             // 
-            label17.Location = new Point(2, 44);
+            label17.Location = new Point(2, 35);
             label17.Margin = new Padding(2, 0, 2, 0);
             label17.Name = "label17";
-            label17.Size = new Size(98, 38);
+            label17.Size = new Size(78, 30);
             label17.TabIndex = 0;
             label17.Text = "Mã khoa:";
             // 
             // dgvKhoa
             // 
-            dataGridViewCellStyle10.BackColor = Color.White;
-            dgvKhoa.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle10;
+            dataGridViewCellStyle31.BackColor = Color.White;
+            dgvKhoa.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle31;
             dgvKhoa.AutoSizeRowsMode = DataGridViewAutoSizeRowsMode.AllCells;
             dgvKhoa.BorderStyle = BorderStyle.FixedSingle;
-            dataGridViewCellStyle11.Alignment = DataGridViewContentAlignment.MiddleCenter;
-            dataGridViewCellStyle11.BackColor = Color.DodgerBlue;
-            dataGridViewCellStyle11.Font = new Font("Segoe UI", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 163);
-            dataGridViewCellStyle11.ForeColor = Color.White;
-            dataGridViewCellStyle11.SelectionBackColor = SystemColors.Highlight;
-            dataGridViewCellStyle11.SelectionForeColor = SystemColors.HighlightText;
-            dataGridViewCellStyle11.WrapMode = DataGridViewTriState.True;
-            dgvKhoa.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle11;
+            dataGridViewCellStyle32.Alignment = DataGridViewContentAlignment.MiddleCenter;
+            dataGridViewCellStyle32.BackColor = Color.DodgerBlue;
+            dataGridViewCellStyle32.Font = new Font("Segoe UI", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 163);
+            dataGridViewCellStyle32.ForeColor = Color.White;
+            dataGridViewCellStyle32.SelectionBackColor = SystemColors.Highlight;
+            dataGridViewCellStyle32.SelectionForeColor = SystemColors.HighlightText;
+            dataGridViewCellStyle32.WrapMode = DataGridViewTriState.True;
+            dgvKhoa.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle32;
             dgvKhoa.ColumnHeadersHeight = 52;
             dgvKhoa.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.EnableResizing;
             dgvKhoa.Columns.AddRange(new DataGridViewColumn[] { MaKhoaCol, TenKhoaCol, SoNganhCol, SoLopCol });
-            dataGridViewCellStyle12.Alignment = DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle12.BackColor = Color.White;
-            dataGridViewCellStyle12.Font = new Font("Segoe UI", 9F);
-            dataGridViewCellStyle12.ForeColor = Color.FromArgb(71, 69, 94);
-            dataGridViewCellStyle12.SelectionBackColor = Color.FromArgb(231, 229, 255);
-            dataGridViewCellStyle12.SelectionForeColor = Color.FromArgb(71, 69, 94);
-            dataGridViewCellStyle12.WrapMode = DataGridViewTriState.False;
-            dgvKhoa.DefaultCellStyle = dataGridViewCellStyle12;
+            dataGridViewCellStyle33.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle33.BackColor = Color.White;
+            dataGridViewCellStyle33.Font = new Font("Segoe UI", 9F);
+            dataGridViewCellStyle33.ForeColor = Color.FromArgb(71, 69, 94);
+            dataGridViewCellStyle33.SelectionBackColor = Color.FromArgb(231, 229, 255);
+            dataGridViewCellStyle33.SelectionForeColor = Color.FromArgb(71, 69, 94);
+            dataGridViewCellStyle33.WrapMode = DataGridViewTriState.False;
+            dgvKhoa.DefaultCellStyle = dataGridViewCellStyle33;
             dgvKhoa.GridColor = Color.FromArgb(231, 229, 255);
-            dgvKhoa.Location = new Point(531, 18);
+            dgvKhoa.Location = new Point(425, 14);
             dgvKhoa.Margin = new Padding(2);
             dgvKhoa.Name = "dgvKhoa";
             dgvKhoa.RowHeadersVisible = false;
             dgvKhoa.RowHeadersWidth = 62;
-            dgvKhoa.Size = new Size(1012, 519);
+            dgvKhoa.RowTemplate.Height = 33;
+            dgvKhoa.Size = new Size(810, 415);
             dgvKhoa.TabIndex = 9;
             dgvKhoa.ThemeStyle.AlternatingRowsStyle.BackColor = Color.White;
             dgvKhoa.ThemeStyle.AlternatingRowsStyle.Font = null;
@@ -2045,7 +2045,7 @@
             tpLop.Location = new Point(210, 4);
             tpLop.Margin = new Padding(2);
             tpLop.Name = "tpLop";
-            tpLop.Size = new Size(1616, 572);
+            tpLop.Size = new Size(1250, 456);
             tpLop.TabIndex = 2;
             tpLop.Text = "Quản lí lớp";
             tpLop.UseVisualStyleBackColor = true;
@@ -2057,23 +2057,22 @@
             guna2CustomGradientPanel9.Controls.Add(btnTimKiemLop);
             guna2CustomGradientPanel9.Controls.Add(cbxTimKiemForLop);
             guna2CustomGradientPanel9.Controls.Add(cbxFieldSearchLop);
-            guna2CustomGradientPanel9.CustomizableEdges = customizableEdges49;
+            guna2CustomGradientPanel9.CustomizableEdges = customizableEdges144;
             guna2CustomGradientPanel9.FillColor = Color.Olive;
-            guna2CustomGradientPanel9.Location = new Point(11, 20);
-            guna2CustomGradientPanel9.Margin = new Padding(4);
+            guna2CustomGradientPanel9.Location = new Point(9, 16);
             guna2CustomGradientPanel9.Name = "guna2CustomGradientPanel9";
-            guna2CustomGradientPanel9.ShadowDecoration.CustomizableEdges = customizableEdges50;
-            guna2CustomGradientPanel9.Size = new Size(492, 188);
+            guna2CustomGradientPanel9.ShadowDecoration.CustomizableEdges = customizableEdges145;
+            guna2CustomGradientPanel9.Size = new Size(394, 150);
             guna2CustomGradientPanel9.TabIndex = 13;
             // 
             // label4
             // 
             label4.AutoSize = true;
             label4.Font = new Font("Segoe UI", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 163);
-            label4.Location = new Point(11, 0);
+            label4.Location = new Point(9, 0);
             label4.Margin = new Padding(2, 0, 2, 0);
             label4.Name = "label4";
-            label4.Size = new Size(104, 30);
+            label4.Size = new Size(86, 23);
             label4.TabIndex = 4;
             label4.Text = "Tìm kiếm";
             // 
@@ -2081,7 +2080,7 @@
             // 
             btnLamMoiLop.BackColor = Color.Transparent;
             btnLamMoiLop.BorderRadius = 25;
-            btnLamMoiLop.CustomizableEdges = customizableEdges45;
+            btnLamMoiLop.CustomizableEdges = customizableEdges140;
             btnLamMoiLop.DisabledState.BorderColor = Color.DarkGray;
             btnLamMoiLop.DisabledState.CustomBorderColor = Color.DarkGray;
             btnLamMoiLop.DisabledState.FillColor = Color.FromArgb(169, 169, 169);
@@ -2089,15 +2088,14 @@
             btnLamMoiLop.FillColor = Color.MediumSlateBlue;
             btnLamMoiLop.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btnLamMoiLop.ForeColor = Color.White;
-            btnLamMoiLop.Location = new Point(252, 102);
-            btnLamMoiLop.Margin = new Padding(4);
+            btnLamMoiLop.Location = new Point(202, 82);
             btnLamMoiLop.Name = "btnLamMoiLop";
             btnLamMoiLop.PressedColor = Color.DimGray;
             btnLamMoiLop.ShadowDecoration.BorderRadius = 27;
             btnLamMoiLop.ShadowDecoration.Color = Color.DarkGray;
-            btnLamMoiLop.ShadowDecoration.CustomizableEdges = customizableEdges46;
+            btnLamMoiLop.ShadowDecoration.CustomizableEdges = customizableEdges141;
             btnLamMoiLop.ShadowDecoration.Enabled = true;
-            btnLamMoiLop.Size = new Size(154, 61);
+            btnLamMoiLop.Size = new Size(123, 49);
             btnLamMoiLop.TabIndex = 3;
             btnLamMoiLop.Text = "Làm mới";
             btnLamMoiLop.Click += btnLamMoiLop_Click;
@@ -2106,7 +2104,7 @@
             // 
             btnTimKiemLop.BackColor = Color.Transparent;
             btnTimKiemLop.BorderRadius = 25;
-            btnTimKiemLop.CustomizableEdges = customizableEdges47;
+            btnTimKiemLop.CustomizableEdges = customizableEdges142;
             btnTimKiemLop.DisabledState.BorderColor = Color.DarkGray;
             btnTimKiemLop.DisabledState.CustomBorderColor = Color.DarkGray;
             btnTimKiemLop.DisabledState.FillColor = Color.FromArgb(169, 169, 169);
@@ -2114,16 +2112,15 @@
             btnTimKiemLop.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btnTimKiemLop.ForeColor = Color.White;
             btnTimKiemLop.HoverState.BorderColor = Color.Yellow;
-            btnTimKiemLop.Location = new Point(25, 102);
-            btnTimKiemLop.Margin = new Padding(4);
+            btnTimKiemLop.Location = new Point(20, 82);
             btnTimKiemLop.Name = "btnTimKiemLop";
             btnTimKiemLop.PressedColor = Color.DimGray;
             btnTimKiemLop.PressedDepth = 15;
             btnTimKiemLop.ShadowDecoration.BorderRadius = 30;
             btnTimKiemLop.ShadowDecoration.Color = Color.DimGray;
-            btnTimKiemLop.ShadowDecoration.CustomizableEdges = customizableEdges48;
+            btnTimKiemLop.ShadowDecoration.CustomizableEdges = customizableEdges143;
             btnTimKiemLop.ShadowDecoration.Enabled = true;
-            btnTimKiemLop.Size = new Size(154, 61);
+            btnTimKiemLop.Size = new Size(123, 49);
             btnTimKiemLop.TabIndex = 2;
             btnTimKiemLop.Text = "Tìm kiếm";
             btnTimKiemLop.Click += btnTimKiemLop_Click;
@@ -2131,20 +2128,18 @@
             // cbxTimKiemForLop
             // 
             cbxTimKiemForLop.FormattingEnabled = true;
-            cbxTimKiemForLop.Location = new Point(140, 41);
-            cbxTimKiemForLop.Margin = new Padding(4);
+            cbxTimKiemForLop.Location = new Point(112, 33);
             cbxTimKiemForLop.Name = "cbxTimKiemForLop";
-            cbxTimKiemForLop.Size = new Size(323, 33);
+            cbxTimKiemForLop.Size = new Size(259, 28);
             cbxTimKiemForLop.TabIndex = 1;
             // 
             // cbxFieldSearchLop
             // 
             cbxFieldSearchLop.FormattingEnabled = true;
             cbxFieldSearchLop.Items.AddRange(new object[] { "Mã lớp", "Tên Lớp", "Ngành" });
-            cbxFieldSearchLop.Location = new Point(4, 41);
-            cbxFieldSearchLop.Margin = new Padding(4);
+            cbxFieldSearchLop.Location = new Point(3, 33);
             cbxFieldSearchLop.Name = "cbxFieldSearchLop";
-            cbxFieldSearchLop.Size = new Size(128, 33);
+            cbxFieldSearchLop.Size = new Size(103, 28);
             cbxFieldSearchLop.TabIndex = 0;
             cbxFieldSearchLop.SelectedIndexChanged += comboBox5_SelectedIndexChanged;
             // 
@@ -2160,29 +2155,28 @@
             guna2CustomGradientPanel8.Controls.Add(label18);
             guna2CustomGradientPanel8.Controls.Add(txtMaLop);
             guna2CustomGradientPanel8.Controls.Add(label19);
-            guna2CustomGradientPanel8.CustomizableEdges = customizableEdges55;
+            guna2CustomGradientPanel8.CustomizableEdges = customizableEdges150;
             guna2CustomGradientPanel8.FillColor4 = Color.Peru;
-            guna2CustomGradientPanel8.Location = new Point(8, 249);
+            guna2CustomGradientPanel8.Location = new Point(6, 199);
             guna2CustomGradientPanel8.Margin = new Padding(2);
             guna2CustomGradientPanel8.Name = "guna2CustomGradientPanel8";
-            guna2CustomGradientPanel8.ShadowDecoration.CustomizableEdges = customizableEdges56;
-            guna2CustomGradientPanel8.Size = new Size(498, 305);
+            guna2CustomGradientPanel8.ShadowDecoration.CustomizableEdges = customizableEdges151;
+            guna2CustomGradientPanel8.Size = new Size(398, 244);
             guna2CustomGradientPanel8.TabIndex = 12;
             // 
             // cbxNganhAtTPLop
             // 
-            cbxNganhAtTPLop.Location = new Point(106, 146);
-            cbxNganhAtTPLop.Margin = new Padding(4);
+            cbxNganhAtTPLop.Location = new Point(85, 117);
             cbxNganhAtTPLop.Name = "cbxNganhAtTPLop";
-            cbxNganhAtTPLop.Size = new Size(199, 33);
+            cbxNganhAtTPLop.Size = new Size(160, 28);
             cbxNganhAtTPLop.TabIndex = 0;
             // 
             // label20
             // 
-            label20.Location = new Point(2, 151);
+            label20.Location = new Point(2, 121);
             label20.Margin = new Padding(2, 0, 2, 0);
             label20.Name = "label20";
-            label20.Size = new Size(98, 28);
+            label20.Size = new Size(78, 22);
             label20.TabIndex = 9;
             label20.Text = "Ngành:";
             // 
@@ -2191,10 +2185,9 @@
             btnXoaLop.IconChar = FontAwesome.Sharp.IconChar.None;
             btnXoaLop.IconColor = Color.Black;
             btnXoaLop.IconFont = FontAwesome.Sharp.IconFont.Auto;
-            btnXoaLop.Location = new Point(348, 225);
-            btnXoaLop.Margin = new Padding(4);
+            btnXoaLop.Location = new Point(278, 180);
             btnXoaLop.Name = "btnXoaLop";
-            btnXoaLop.Size = new Size(118, 44);
+            btnXoaLop.Size = new Size(94, 35);
             btnXoaLop.TabIndex = 7;
             btnXoaLop.Text = "Xóa";
             btnXoaLop.UseVisualStyleBackColor = true;
@@ -2205,10 +2198,9 @@
             btnSuaLop.IconChar = FontAwesome.Sharp.IconChar.None;
             btnSuaLop.IconColor = Color.Black;
             btnSuaLop.IconFont = FontAwesome.Sharp.IconFont.Auto;
-            btnSuaLop.Location = new Point(187, 225);
-            btnSuaLop.Margin = new Padding(4);
+            btnSuaLop.Location = new Point(150, 180);
             btnSuaLop.Name = "btnSuaLop";
-            btnSuaLop.Size = new Size(118, 44);
+            btnSuaLop.Size = new Size(94, 35);
             btnSuaLop.TabIndex = 6;
             btnSuaLop.Text = "Sửa";
             btnSuaLop.UseVisualStyleBackColor = true;
@@ -2222,10 +2214,9 @@
             btnThemLop.IconChar = FontAwesome.Sharp.IconChar.None;
             btnThemLop.IconColor = Color.Black;
             btnThemLop.IconFont = FontAwesome.Sharp.IconFont.Auto;
-            btnThemLop.Location = new Point(28, 225);
-            btnThemLop.Margin = new Padding(4);
+            btnThemLop.Location = new Point(22, 180);
             btnThemLop.Name = "btnThemLop";
-            btnThemLop.Size = new Size(118, 44);
+            btnThemLop.Size = new Size(94, 35);
             btnThemLop.TabIndex = 5;
             btnThemLop.Text = "Thêm";
             btnThemLop.UseVisualStyleBackColor = false;
@@ -2234,7 +2225,7 @@
             // txtTenLop
             // 
             txtTenLop.BorderColor = Color.FromArgb(0, 64, 0);
-            txtTenLop.CustomizableEdges = customizableEdges51;
+            txtTenLop.CustomizableEdges = customizableEdges146;
             txtTenLop.DefaultText = "";
             txtTenLop.DisabledState.BorderColor = Color.FromArgb(208, 208, 208);
             txtTenLop.DisabledState.FillColor = Color.FromArgb(226, 226, 226);
@@ -2243,21 +2234,21 @@
             txtTenLop.FocusedState.BorderColor = Color.FromArgb(94, 148, 255);
             txtTenLop.Font = new Font("Segoe UI", 9F);
             txtTenLop.HoverState.BorderColor = Color.FromArgb(94, 148, 255);
-            txtTenLop.Location = new Point(109, 92);
-            txtTenLop.Margin = new Padding(4, 5, 4, 5);
+            txtTenLop.Location = new Point(87, 74);
+            txtTenLop.Margin = new Padding(3, 4, 3, 4);
             txtTenLop.Name = "txtTenLop";
             txtTenLop.PlaceholderText = "";
             txtTenLop.SelectedText = "";
-            txtTenLop.ShadowDecoration.CustomizableEdges = customizableEdges52;
-            txtTenLop.Size = new Size(331, 40);
+            txtTenLop.ShadowDecoration.CustomizableEdges = customizableEdges147;
+            txtTenLop.Size = new Size(265, 32);
             txtTenLop.TabIndex = 4;
             // 
             // label14
             // 
-            label14.Location = new Point(2, 104);
+            label14.Location = new Point(2, 83);
             label14.Margin = new Padding(2, 0, 2, 0);
             label14.Name = "label14";
-            label14.Size = new Size(98, 28);
+            label14.Size = new Size(78, 22);
             label14.TabIndex = 3;
             label14.Text = "Tên Lớp:";
             // 
@@ -2265,17 +2256,17 @@
             // 
             label18.AutoSize = true;
             label18.Font = new Font("Segoe UI", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 163);
-            label18.Location = new Point(15, 0);
+            label18.Location = new Point(12, 0);
             label18.Margin = new Padding(2, 0, 2, 0);
             label18.Name = "label18";
-            label18.Size = new Size(119, 30);
+            label18.Size = new Size(95, 23);
             label18.TabIndex = 2;
             label18.Text = "Chức năng";
             // 
             // txtMaLop
             // 
             txtMaLop.BorderColor = Color.FromArgb(0, 64, 0);
-            txtMaLop.CustomizableEdges = customizableEdges53;
+            txtMaLop.CustomizableEdges = customizableEdges148;
             txtMaLop.DefaultText = "";
             txtMaLop.DisabledState.BorderColor = Color.FromArgb(208, 208, 208);
             txtMaLop.DisabledState.FillColor = Color.FromArgb(226, 226, 226);
@@ -2285,57 +2276,58 @@
             txtMaLop.FocusedState.BorderColor = Color.FromArgb(94, 148, 255);
             txtMaLop.Font = new Font("Segoe UI", 9F);
             txtMaLop.HoverState.BorderColor = Color.FromArgb(94, 148, 255);
-            txtMaLop.Location = new Point(108, 44);
-            txtMaLop.Margin = new Padding(4, 5, 4, 5);
+            txtMaLop.Location = new Point(86, 35);
+            txtMaLop.Margin = new Padding(3, 4, 3, 4);
             txtMaLop.Name = "txtMaLop";
             txtMaLop.PlaceholderText = "";
             txtMaLop.SelectedText = "";
-            txtMaLop.ShadowDecoration.CustomizableEdges = customizableEdges54;
-            txtMaLop.Size = new Size(332, 38);
+            txtMaLop.ShadowDecoration.CustomizableEdges = customizableEdges149;
+            txtMaLop.Size = new Size(266, 30);
             txtMaLop.TabIndex = 1;
             // 
             // label19
             // 
-            label19.Location = new Point(2, 44);
+            label19.Location = new Point(2, 35);
             label19.Margin = new Padding(2, 0, 2, 0);
             label19.Name = "label19";
-            label19.Size = new Size(98, 38);
+            label19.Size = new Size(78, 30);
             label19.TabIndex = 0;
             label19.Text = "Mã Lớp:";
             // 
             // dgvLop
             // 
-            dataGridViewCellStyle13.BackColor = Color.White;
-            dgvLop.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle13;
+            dataGridViewCellStyle34.BackColor = Color.White;
+            dgvLop.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle34;
             dgvLop.AutoSizeRowsMode = DataGridViewAutoSizeRowsMode.AllCells;
             dgvLop.BorderStyle = BorderStyle.FixedSingle;
-            dataGridViewCellStyle14.Alignment = DataGridViewContentAlignment.MiddleCenter;
-            dataGridViewCellStyle14.BackColor = Color.DodgerBlue;
-            dataGridViewCellStyle14.Font = new Font("Segoe UI", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 163);
-            dataGridViewCellStyle14.ForeColor = Color.White;
-            dataGridViewCellStyle14.SelectionBackColor = SystemColors.Highlight;
-            dataGridViewCellStyle14.SelectionForeColor = SystemColors.HighlightText;
-            dataGridViewCellStyle14.WrapMode = DataGridViewTriState.True;
-            dgvLop.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle14;
+            dataGridViewCellStyle35.Alignment = DataGridViewContentAlignment.MiddleCenter;
+            dataGridViewCellStyle35.BackColor = Color.DodgerBlue;
+            dataGridViewCellStyle35.Font = new Font("Segoe UI", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 163);
+            dataGridViewCellStyle35.ForeColor = Color.White;
+            dataGridViewCellStyle35.SelectionBackColor = SystemColors.Highlight;
+            dataGridViewCellStyle35.SelectionForeColor = SystemColors.HighlightText;
+            dataGridViewCellStyle35.WrapMode = DataGridViewTriState.True;
+            dgvLop.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle35;
             dgvLop.ColumnHeadersHeight = 52;
             dgvLop.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.EnableResizing;
             dgvLop.Columns.AddRange(new DataGridViewColumn[] { maLopColAtTpLop, tenLopColAtTpLop, nganhColAtTpLop, Column25, dataGridViewTextBoxColumn8 });
-            dataGridViewCellStyle15.Alignment = DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle15.BackColor = Color.White;
-            dataGridViewCellStyle15.Font = new Font("Segoe UI", 9F);
-            dataGridViewCellStyle15.ForeColor = Color.FromArgb(71, 69, 94);
-            dataGridViewCellStyle15.SelectionBackColor = Color.FromArgb(231, 229, 255);
-            dataGridViewCellStyle15.SelectionForeColor = Color.FromArgb(71, 69, 94);
-            dataGridViewCellStyle15.WrapMode = DataGridViewTriState.False;
-            dgvLop.DefaultCellStyle = dataGridViewCellStyle15;
+            dataGridViewCellStyle36.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle36.BackColor = Color.White;
+            dataGridViewCellStyle36.Font = new Font("Segoe UI", 9F);
+            dataGridViewCellStyle36.ForeColor = Color.FromArgb(71, 69, 94);
+            dataGridViewCellStyle36.SelectionBackColor = Color.FromArgb(231, 229, 255);
+            dataGridViewCellStyle36.SelectionForeColor = Color.FromArgb(71, 69, 94);
+            dataGridViewCellStyle36.WrapMode = DataGridViewTriState.False;
+            dgvLop.DefaultCellStyle = dataGridViewCellStyle36;
             dgvLop.GridColor = Color.FromArgb(231, 229, 255);
-            dgvLop.Location = new Point(579, 20);
+            dgvLop.Location = new Point(463, 16);
             dgvLop.Margin = new Padding(2);
             dgvLop.MultiSelect = false;
             dgvLop.Name = "dgvLop";
             dgvLop.RowHeadersVisible = false;
             dgvLop.RowHeadersWidth = 62;
-            dgvLop.Size = new Size(960, 534);
+            dgvLop.RowTemplate.Height = 33;
+            dgvLop.Size = new Size(768, 427);
             dgvLop.TabIndex = 11;
             dgvLop.ThemeStyle.AlternatingRowsStyle.BackColor = Color.White;
             dgvLop.ThemeStyle.AlternatingRowsStyle.Font = null;
@@ -2396,23 +2388,23 @@
             guna2ShadowPanel4.Controls.Add(lblTongSoKhoa);
             guna2ShadowPanel4.Controls.Add(label9);
             guna2ShadowPanel4.FillColor = Color.White;
-            guna2ShadowPanel4.Location = new Point(1441, 2);
+            guna2ShadowPanel4.Location = new Point(1153, 2);
             guna2ShadowPanel4.Margin = new Padding(2);
             guna2ShadowPanel4.Name = "guna2ShadowPanel4";
             guna2ShadowPanel4.Radius = 12;
             guna2ShadowPanel4.ShadowColor = SystemColors.ActiveCaptionText;
             guna2ShadowPanel4.ShadowShift = 4;
             guna2ShadowPanel4.ShadowStyle = Guna.UI2.WinForms.Guna2ShadowPanel.ShadowMode.Dropped;
-            guna2ShadowPanel4.Size = new Size(386, 155);
+            guna2ShadowPanel4.Size = new Size(309, 124);
             guna2ShadowPanel4.TabIndex = 6;
             // 
             // lblTongSoKhoa
             // 
             lblTongSoKhoa.Font = new Font("Yu Gothic UI", 22F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            lblTongSoKhoa.Location = new Point(14, 20);
+            lblTongSoKhoa.Location = new Point(11, 16);
             lblTongSoKhoa.Margin = new Padding(2, 0, 2, 0);
             lblTongSoKhoa.Name = "lblTongSoKhoa";
-            lblTongSoKhoa.Size = new Size(158, 54);
+            lblTongSoKhoa.Size = new Size(126, 43);
             lblTongSoKhoa.TabIndex = 2;
             lblTongSoKhoa.Text = "1234";
             // 
@@ -2420,10 +2412,10 @@
             // 
             label9.AutoSize = true;
             label9.Font = new Font("Segoe UI", 10F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label9.Location = new Point(14, 89);
+            label9.Location = new Point(11, 71);
             label9.Margin = new Padding(2, 0, 2, 0);
             label9.Name = "label9";
-            label9.Size = new Size(214, 28);
+            label9.Size = new Size(179, 23);
             label9.TabIndex = 1;
             label9.Text = "Tổng số khoa hiện có\r\n";
             // 
@@ -2433,23 +2425,23 @@
             guna2ShadowPanel3.Controls.Add(lblTongSoLop);
             guna2ShadowPanel3.Controls.Add(label7);
             guna2ShadowPanel3.FillColor = Color.White;
-            guna2ShadowPanel3.Location = new Point(740, 2);
+            guna2ShadowPanel3.Location = new Point(592, 2);
             guna2ShadowPanel3.Margin = new Padding(2);
             guna2ShadowPanel3.Name = "guna2ShadowPanel3";
             guna2ShadowPanel3.Radius = 12;
             guna2ShadowPanel3.ShadowColor = SystemColors.ActiveCaptionText;
             guna2ShadowPanel3.ShadowShift = 4;
             guna2ShadowPanel3.ShadowStyle = Guna.UI2.WinForms.Guna2ShadowPanel.ShadowMode.Dropped;
-            guna2ShadowPanel3.Size = new Size(386, 160);
+            guna2ShadowPanel3.Size = new Size(309, 128);
             guna2ShadowPanel3.TabIndex = 5;
             // 
             // lblTongSoLop
             // 
             lblTongSoLop.Font = new Font("Yu Gothic UI", 22F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            lblTongSoLop.Location = new Point(14, 20);
+            lblTongSoLop.Location = new Point(11, 16);
             lblTongSoLop.Margin = new Padding(2, 0, 2, 0);
             lblTongSoLop.Name = "lblTongSoLop";
-            lblTongSoLop.Size = new Size(158, 54);
+            lblTongSoLop.Size = new Size(126, 43);
             lblTongSoLop.TabIndex = 2;
             lblTongSoLop.Text = "1234";
             // 
@@ -2457,10 +2449,10 @@
             // 
             label7.AutoSize = true;
             label7.Font = new Font("Segoe UI", 10F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label7.Location = new Point(14, 89);
+            label7.Location = new Point(11, 71);
             label7.Margin = new Padding(2, 0, 2, 0);
             label7.Name = "label7";
-            label7.Size = new Size(199, 28);
+            label7.Size = new Size(167, 23);
             label7.TabIndex = 1;
             label7.Text = "Tổng số lớp hiện có\r\n";
             // 
@@ -2476,16 +2468,16 @@
             guna2ShadowPanel2.Radius = 12;
             guna2ShadowPanel2.ShadowColor = SystemColors.ActiveCaptionText;
             guna2ShadowPanel2.ShadowStyle = Guna.UI2.WinForms.Guna2ShadowPanel.ShadowMode.Dropped;
-            guna2ShadowPanel2.Size = new Size(386, 155);
+            guna2ShadowPanel2.Size = new Size(309, 124);
             guna2ShadowPanel2.TabIndex = 4;
             // 
             // lbltongSoNganh
             // 
             lbltongSoNganh.Font = new Font("Yu Gothic UI", 22F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            lbltongSoNganh.Location = new Point(14, 20);
+            lbltongSoNganh.Location = new Point(11, 16);
             lbltongSoNganh.Margin = new Padding(2, 0, 2, 0);
             lbltongSoNganh.Name = "lbltongSoNganh";
-            lbltongSoNganh.Size = new Size(161, 54);
+            lbltongSoNganh.Size = new Size(129, 43);
             lbltongSoNganh.TabIndex = 2;
             lbltongSoNganh.Text = "1234";
             // 
@@ -2493,10 +2485,10 @@
             // 
             label5.AutoSize = true;
             label5.Font = new Font("Segoe UI", 10F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label5.Location = new Point(14, 89);
+            label5.Location = new Point(11, 71);
             label5.Margin = new Padding(2, 0, 2, 0);
             label5.Name = "label5";
-            label5.Size = new Size(227, 28);
+            label5.Size = new Size(190, 23);
             label5.TabIndex = 1;
             label5.Text = "Tổng số ngành hiện có";
             // 
@@ -2508,7 +2500,7 @@
             tpBaoCaoThongKe.Location = new Point(4, 64);
             tpBaoCaoThongKe.Margin = new Padding(2);
             tpBaoCaoThongKe.Name = "tpBaoCaoThongKe";
-            tpBaoCaoThongKe.Size = new Size(1872, 860);
+            tpBaoCaoThongKe.Size = new Size(1488, 674);
             tpBaoCaoThongKe.TabIndex = 4;
             tpBaoCaoThongKe.Text = "Báo cáo/Thống kê";
             tpBaoCaoThongKe.UseVisualStyleBackColor = true;
@@ -2519,45 +2511,43 @@
             guna2CustomGradientPanel13.BorderRadius = 15;
             guna2CustomGradientPanel13.BorderThickness = 2;
             guna2CustomGradientPanel13.Controls.Add(chartThongKe);
-            guna2CustomGradientPanel13.CustomizableEdges = customizableEdges57;
+            guna2CustomGradientPanel13.CustomizableEdges = customizableEdges152;
             guna2CustomGradientPanel13.FillColor = Color.Coral;
-            guna2CustomGradientPanel13.Location = new Point(1218, 352);
-            guna2CustomGradientPanel13.Margin = new Padding(4);
+            guna2CustomGradientPanel13.Location = new Point(974, 282);
             guna2CustomGradientPanel13.Name = "guna2CustomGradientPanel13";
-            guna2CustomGradientPanel13.ShadowDecoration.CustomizableEdges = customizableEdges58;
-            guna2CustomGradientPanel13.Size = new Size(636, 430);
+            guna2CustomGradientPanel13.ShadowDecoration.CustomizableEdges = customizableEdges153;
+            guna2CustomGradientPanel13.Size = new Size(509, 344);
             guna2CustomGradientPanel13.TabIndex = 2;
             // 
             // chartThongKe
             // 
             chartThongKe.BorderlineColor = Color.Black;
-            chartArea1.Name = "ChartArea1";
-            chartThongKe.ChartAreas.Add(chartArea1);
-            legend1.Name = "Legend1";
-            chartThongKe.Legends.Add(legend1);
-            chartThongKe.Location = new Point(41, 51);
-            chartThongKe.Margin = new Padding(4);
+            chartArea2.Name = "ChartArea1";
+            chartThongKe.ChartAreas.Add(chartArea2);
+            legend2.Name = "Legend1";
+            chartThongKe.Legends.Add(legend2);
+            chartThongKe.Location = new Point(33, 41);
             chartThongKe.Name = "chartThongKe";
-            series1.ChartArea = "ChartArea1";
-            series1.ChartType = System.Windows.Forms.DataVisualization.Charting.SeriesChartType.Pie;
-            series1.Legend = "Legend1";
-            series1.Name = "Series1";
-            dataPoint1.AxisLabel = "Đang Học ";
-            dataPoint1.BorderColor = Color.Black;
-            dataPoint1.Color = Color.FromArgb(0, 192, 0);
-            dataPoint1.Font = new Font("Microsoft Sans Serif", 8F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            dataPoint1.LabelBackColor = Color.Transparent;
-            dataPoint1.LabelBorderColor = Color.Transparent;
-            dataPoint1.LabelForeColor = Color.White;
-            dataPoint2.AxisLabel = "Tạm ";
-            dataPoint2.BorderColor = Color.Black;
-            dataPoint2.Color = Color.Red;
-            dataPoint2.Font = new Font("Microsoft Sans Serif", 8F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            dataPoint2.LabelForeColor = Color.White;
-            series1.Points.Add(dataPoint1);
-            series1.Points.Add(dataPoint2);
-            chartThongKe.Series.Add(series1);
-            chartThongKe.Size = new Size(572, 322);
+            series2.ChartArea = "ChartArea1";
+            series2.ChartType = System.Windows.Forms.DataVisualization.Charting.SeriesChartType.Pie;
+            series2.Legend = "Legend1";
+            series2.Name = "Series1";
+            dataPoint3.AxisLabel = "Đang Học ";
+            dataPoint3.BorderColor = Color.Black;
+            dataPoint3.Color = Color.FromArgb(0, 192, 0);
+            dataPoint3.Font = new Font("Microsoft Sans Serif", 8F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            dataPoint3.LabelBackColor = Color.Transparent;
+            dataPoint3.LabelBorderColor = Color.Transparent;
+            dataPoint3.LabelForeColor = Color.White;
+            dataPoint4.AxisLabel = "Tạm ";
+            dataPoint4.BorderColor = Color.Black;
+            dataPoint4.Color = Color.Red;
+            dataPoint4.Font = new Font("Microsoft Sans Serif", 8F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            dataPoint4.LabelForeColor = Color.White;
+            series2.Points.Add(dataPoint3);
+            series2.Points.Add(dataPoint4);
+            chartThongKe.Series.Add(series2);
+            chartThongKe.Size = new Size(458, 258);
             chartThongKe.TabIndex = 0;
             chartThongKe.Text = "chart1";
             // 
@@ -2568,46 +2558,45 @@
             guna2CustomGradientPanel12.BorderThickness = 2;
             guna2CustomGradientPanel12.Controls.Add(dgvDSSVDangHoc);
             guna2CustomGradientPanel12.Controls.Add(dgvDSSVTamVang);
-            guna2CustomGradientPanel12.CustomizableEdges = customizableEdges18;
+            guna2CustomGradientPanel12.CustomizableEdges = customizableEdges97;
             guna2CustomGradientPanel12.FillColor2 = Color.SeaShell;
             guna2CustomGradientPanel12.FillColor3 = Color.Tomato;
-            guna2CustomGradientPanel12.Location = new Point(19, 352);
-            guna2CustomGradientPanel12.Margin = new Padding(4);
+            guna2CustomGradientPanel12.Location = new Point(15, 282);
             guna2CustomGradientPanel12.Name = "guna2CustomGradientPanel12";
-            guna2CustomGradientPanel12.ShadowDecoration.CustomizableEdges = customizableEdges59;
-            guna2CustomGradientPanel12.Size = new Size(1190, 430);
+            guna2CustomGradientPanel12.ShadowDecoration.CustomizableEdges = customizableEdges154;
+            guna2CustomGradientPanel12.Size = new Size(952, 344);
             guna2CustomGradientPanel12.TabIndex = 1;
             // 
             // dgvDSSVDangHoc
             // 
-            dataGridViewCellStyle16.BackColor = Color.White;
-            dgvDSSVDangHoc.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle16;
-            dataGridViewCellStyle17.Alignment = DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle17.BackColor = Color.FromArgb(100, 88, 255);
-            dataGridViewCellStyle17.Font = new Font("Segoe UI", 9F);
-            dataGridViewCellStyle17.ForeColor = Color.White;
-            dataGridViewCellStyle17.SelectionBackColor = SystemColors.Highlight;
-            dataGridViewCellStyle17.SelectionForeColor = SystemColors.HighlightText;
-            dataGridViewCellStyle17.WrapMode = DataGridViewTriState.True;
-            dgvDSSVDangHoc.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle17;
+            dataGridViewCellStyle37.BackColor = Color.White;
+            dgvDSSVDangHoc.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle37;
+            dataGridViewCellStyle38.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle38.BackColor = Color.FromArgb(100, 88, 255);
+            dataGridViewCellStyle38.Font = new Font("Segoe UI", 9F);
+            dataGridViewCellStyle38.ForeColor = Color.White;
+            dataGridViewCellStyle38.SelectionBackColor = SystemColors.Highlight;
+            dataGridViewCellStyle38.SelectionForeColor = SystemColors.HighlightText;
+            dataGridViewCellStyle38.WrapMode = DataGridViewTriState.True;
+            dgvDSSVDangHoc.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle38;
             dgvDSSVDangHoc.ColumnHeadersHeight = 52;
             dgvDSSVDangHoc.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.EnableResizing;
             dgvDSSVDangHoc.Columns.AddRange(new DataGridViewColumn[] { maSVColIndgvLearning, tenSVInDgvLearning, ngaySinhInDgvLearning, gioiTinhInDgvLearning, diaChiInDgvLearning, SdtInDgvLearning, lopInDgvLearning });
-            dataGridViewCellStyle18.Alignment = DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle18.BackColor = Color.White;
-            dataGridViewCellStyle18.Font = new Font("Segoe UI", 9F);
-            dataGridViewCellStyle18.ForeColor = Color.FromArgb(71, 69, 94);
-            dataGridViewCellStyle18.SelectionBackColor = Color.FromArgb(231, 229, 255);
-            dataGridViewCellStyle18.SelectionForeColor = Color.FromArgb(71, 69, 94);
-            dataGridViewCellStyle18.WrapMode = DataGridViewTriState.False;
-            dgvDSSVDangHoc.DefaultCellStyle = dataGridViewCellStyle18;
+            dataGridViewCellStyle39.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle39.BackColor = Color.White;
+            dataGridViewCellStyle39.Font = new Font("Segoe UI", 9F);
+            dataGridViewCellStyle39.ForeColor = Color.FromArgb(71, 69, 94);
+            dataGridViewCellStyle39.SelectionBackColor = Color.FromArgb(231, 229, 255);
+            dataGridViewCellStyle39.SelectionForeColor = Color.FromArgb(71, 69, 94);
+            dataGridViewCellStyle39.WrapMode = DataGridViewTriState.False;
+            dgvDSSVDangHoc.DefaultCellStyle = dataGridViewCellStyle39;
             dgvDSSVDangHoc.GridColor = Color.FromArgb(231, 229, 255);
-            dgvDSSVDangHoc.Location = new Point(20, 19);
-            dgvDSSVDangHoc.Margin = new Padding(4);
+            dgvDSSVDangHoc.Location = new Point(16, 15);
             dgvDSSVDangHoc.Name = "dgvDSSVDangHoc";
             dgvDSSVDangHoc.RowHeadersVisible = false;
             dgvDSSVDangHoc.RowHeadersWidth = 62;
-            dgvDSSVDangHoc.Size = new Size(1132, 381);
+            dgvDSSVDangHoc.RowTemplate.Height = 33;
+            dgvDSSVDangHoc.Size = new Size(906, 305);
             dgvDSSVDangHoc.TabIndex = 1;
             dgvDSSVDangHoc.ThemeStyle.AlternatingRowsStyle.BackColor = Color.White;
             dgvDSSVDangHoc.ThemeStyle.AlternatingRowsStyle.Font = null;
@@ -2683,35 +2672,35 @@
             // 
             // dgvDSSVTamVang
             // 
-            dataGridViewCellStyle19.BackColor = Color.White;
-            dgvDSSVTamVang.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle19;
+            dataGridViewCellStyle40.BackColor = Color.White;
+            dgvDSSVTamVang.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle40;
             dgvDSSVTamVang.AutoSizeRowsMode = DataGridViewAutoSizeRowsMode.AllCellsExceptHeaders;
-            dataGridViewCellStyle20.Alignment = DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle20.BackColor = Color.FromArgb(100, 88, 255);
-            dataGridViewCellStyle20.Font = new Font("Segoe UI", 9F);
-            dataGridViewCellStyle20.ForeColor = Color.White;
-            dataGridViewCellStyle20.SelectionBackColor = SystemColors.Highlight;
-            dataGridViewCellStyle20.SelectionForeColor = SystemColors.HighlightText;
-            dataGridViewCellStyle20.WrapMode = DataGridViewTriState.True;
-            dgvDSSVTamVang.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle20;
+            dataGridViewCellStyle41.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle41.BackColor = Color.FromArgb(100, 88, 255);
+            dataGridViewCellStyle41.Font = new Font("Segoe UI", 9F);
+            dataGridViewCellStyle41.ForeColor = Color.White;
+            dataGridViewCellStyle41.SelectionBackColor = SystemColors.Highlight;
+            dataGridViewCellStyle41.SelectionForeColor = SystemColors.HighlightText;
+            dataGridViewCellStyle41.WrapMode = DataGridViewTriState.True;
+            dgvDSSVTamVang.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle41;
             dgvDSSVTamVang.ColumnHeadersHeight = 52;
             dgvDSSVTamVang.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.EnableResizing;
             dgvDSSVTamVang.Columns.AddRange(new DataGridViewColumn[] { MaSVCol, TenSVCol, ngaySinhCol, gioiTinhCol, diaChiCol, sdtCol, lopCol });
-            dataGridViewCellStyle21.Alignment = DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle21.BackColor = Color.White;
-            dataGridViewCellStyle21.Font = new Font("Segoe UI", 9F);
-            dataGridViewCellStyle21.ForeColor = Color.FromArgb(71, 69, 94);
-            dataGridViewCellStyle21.SelectionBackColor = Color.FromArgb(231, 229, 255);
-            dataGridViewCellStyle21.SelectionForeColor = Color.FromArgb(71, 69, 94);
-            dataGridViewCellStyle21.WrapMode = DataGridViewTriState.False;
-            dgvDSSVTamVang.DefaultCellStyle = dataGridViewCellStyle21;
+            dataGridViewCellStyle42.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle42.BackColor = Color.White;
+            dataGridViewCellStyle42.Font = new Font("Segoe UI", 9F);
+            dataGridViewCellStyle42.ForeColor = Color.FromArgb(71, 69, 94);
+            dataGridViewCellStyle42.SelectionBackColor = Color.FromArgb(231, 229, 255);
+            dataGridViewCellStyle42.SelectionForeColor = Color.FromArgb(71, 69, 94);
+            dataGridViewCellStyle42.WrapMode = DataGridViewTriState.False;
+            dgvDSSVTamVang.DefaultCellStyle = dataGridViewCellStyle42;
             dgvDSSVTamVang.GridColor = Color.FromArgb(231, 229, 255);
-            dgvDSSVTamVang.Location = new Point(20, 18);
-            dgvDSSVTamVang.Margin = new Padding(4);
+            dgvDSSVTamVang.Location = new Point(16, 14);
             dgvDSSVTamVang.Name = "dgvDSSVTamVang";
             dgvDSSVTamVang.RowHeadersVisible = false;
             dgvDSSVTamVang.RowHeadersWidth = 62;
-            dgvDSSVTamVang.Size = new Size(1132, 382);
+            dgvDSSVTamVang.RowTemplate.Height = 33;
+            dgvDSSVTamVang.Size = new Size(906, 306);
             dgvDSSVTamVang.TabIndex = 0;
             dgvDSSVTamVang.ThemeStyle.AlternatingRowsStyle.BackColor = Color.White;
             dgvDSSVTamVang.ThemeStyle.AlternatingRowsStyle.Font = null;
@@ -2793,48 +2782,48 @@
             guna2CustomGradientPanel10.Controls.Add(guna2ShadowPanel8);
             guna2CustomGradientPanel10.Controls.Add(btnDSSVTamVang);
             guna2CustomGradientPanel10.Controls.Add(btnDSSVDangHoc);
-            guna2CustomGradientPanel10.CustomizableEdges = customizableEdges60;
+            guna2CustomGradientPanel10.CustomizableEdges = customizableEdges155;
             guna2CustomGradientPanel10.FillColor = Color.Moccasin;
-            guna2CustomGradientPanel10.Location = new Point(19, 20);
-            guna2CustomGradientPanel10.Margin = new Padding(4);
+            guna2CustomGradientPanel10.Location = new Point(15, 16);
             guna2CustomGradientPanel10.Name = "guna2CustomGradientPanel10";
-            guna2CustomGradientPanel10.ShadowDecoration.CustomizableEdges = customizableEdges61;
-            guna2CustomGradientPanel10.Size = new Size(1834, 324);
+            guna2CustomGradientPanel10.ShadowDecoration.CustomizableEdges = customizableEdges156;
+            guna2CustomGradientPanel10.Size = new Size(1467, 259);
             guna2CustomGradientPanel10.TabIndex = 0;
             // 
             // guna2ShadowPanel8
             // 
             guna2ShadowPanel8.BackColor = Color.Transparent;
-            guna2ShadowPanel8.Controls.Add(label24);
+            guna2ShadowPanel8.Controls.Add(totalSVinBaoCao);
             guna2ShadowPanel8.Controls.Add(label25);
             guna2ShadowPanel8.FillColor = Color.White;
-            guna2ShadowPanel8.Location = new Point(1326, 50);
+            guna2ShadowPanel8.Location = new Point(1061, 40);
             guna2ShadowPanel8.Margin = new Padding(2);
             guna2ShadowPanel8.Name = "guna2ShadowPanel8";
             guna2ShadowPanel8.Radius = 12;
             guna2ShadowPanel8.ShadowColor = SystemColors.ActiveCaptionText;
             guna2ShadowPanel8.ShadowStyle = Guna.UI2.WinForms.Guna2ShadowPanel.ShadowMode.Dropped;
-            guna2ShadowPanel8.Size = new Size(418, 212);
+            guna2ShadowPanel8.Size = new Size(334, 170);
             guna2ShadowPanel8.TabIndex = 6;
             // 
-            // label24
+            // totalSVinBaoCao
             // 
-            label24.Font = new Font("Yu Gothic UI", 22F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label24.Location = new Point(18, 25);
-            label24.Margin = new Padding(2, 0, 2, 0);
-            label24.Name = "label24";
-            label24.Size = new Size(198, 68);
-            label24.TabIndex = 2;
-            label24.Text = "1234";
+            totalSVinBaoCao.Font = new Font("Yu Gothic UI", 22F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            totalSVinBaoCao.Location = new Point(14, 20);
+            totalSVinBaoCao.Margin = new Padding(2, 0, 2, 0);
+            totalSVinBaoCao.Name = "totalSVinBaoCao";
+            totalSVinBaoCao.Size = new Size(158, 54);
+            totalSVinBaoCao.TabIndex = 2;
+            totalSVinBaoCao.Text = "1234";
+            totalSVinBaoCao.Click += label24_Click;
             // 
             // label25
             // 
             label25.AutoSize = true;
             label25.Font = new Font("Segoe UI", 10F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label25.Location = new Point(18, 111);
+            label25.Location = new Point(14, 89);
             label25.Margin = new Padding(2, 0, 2, 0);
             label25.Name = "label25";
-            label25.Size = new Size(193, 56);
+            label25.Size = new Size(162, 46);
             label25.TabIndex = 1;
             label25.Text = "Tổng số sinh viên \r\ncó trong danh sách";
             // 
@@ -2844,13 +2833,13 @@
             btnDSSVTamVang.Controls.Add(lblTotalSinVienTamVang);
             btnDSSVTamVang.Controls.Add(label23);
             btnDSSVTamVang.FillColor = Color.White;
-            btnDSSVTamVang.Location = new Point(682, 50);
+            btnDSSVTamVang.Location = new Point(546, 40);
             btnDSSVTamVang.Margin = new Padding(2);
             btnDSSVTamVang.Name = "btnDSSVTamVang";
             btnDSSVTamVang.Radius = 12;
             btnDSSVTamVang.ShadowColor = SystemColors.ActiveCaptionText;
             btnDSSVTamVang.ShadowStyle = Guna.UI2.WinForms.Guna2ShadowPanel.ShadowMode.Dropped;
-            btnDSSVTamVang.Size = new Size(508, 212);
+            btnDSSVTamVang.Size = new Size(406, 170);
             btnDSSVTamVang.TabIndex = 5;
             btnDSSVTamVang.Paint += btnDSSVTamVang_Paint;
             btnDSSVTamVang.MouseClick += btnDSSVTamVang_MouseClick;
@@ -2860,10 +2849,10 @@
             // lblTotalSinVienTamVang
             // 
             lblTotalSinVienTamVang.Font = new Font("Yu Gothic UI", 22F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            lblTotalSinVienTamVang.Location = new Point(18, 25);
+            lblTotalSinVienTamVang.Location = new Point(14, 20);
             lblTotalSinVienTamVang.Margin = new Padding(2, 0, 2, 0);
             lblTotalSinVienTamVang.Name = "lblTotalSinVienTamVang";
-            lblTotalSinVienTamVang.Size = new Size(198, 68);
+            lblTotalSinVienTamVang.Size = new Size(158, 54);
             lblTotalSinVienTamVang.TabIndex = 2;
             lblTotalSinVienTamVang.Text = "1234";
             // 
@@ -2872,10 +2861,10 @@
             label23.AutoSize = true;
             label23.Font = new Font("Segoe UI", 10F, FontStyle.Bold, GraphicsUnit.Point, 0);
             label23.ForeColor = Color.Red;
-            label23.Location = new Point(18, 111);
+            label23.Location = new Point(14, 89);
             label23.Margin = new Padding(2, 0, 2, 0);
             label23.Name = "label23";
-            label23.Size = new Size(306, 56);
+            label23.Size = new Size(256, 46);
             label23.TabIndex = 1;
             label23.Text = "Danh sách sinh viên tốt nghiệp\r\n\r\n";
             // 
@@ -2885,13 +2874,13 @@
             btnDSSVDangHoc.Controls.Add(lblToTalSinhVienDangHoc);
             btnDSSVDangHoc.Controls.Add(label21);
             btnDSSVDangHoc.FillColor = Color.White;
-            btnDSSVDangHoc.Location = new Point(50, 50);
+            btnDSSVDangHoc.Location = new Point(40, 40);
             btnDSSVDangHoc.Margin = new Padding(2);
             btnDSSVDangHoc.Name = "btnDSSVDangHoc";
             btnDSSVDangHoc.Radius = 12;
             btnDSSVDangHoc.ShadowColor = SystemColors.ActiveCaptionText;
             btnDSSVDangHoc.ShadowStyle = Guna.UI2.WinForms.Guna2ShadowPanel.ShadowMode.Dropped;
-            btnDSSVDangHoc.Size = new Size(508, 212);
+            btnDSSVDangHoc.Size = new Size(406, 170);
             btnDSSVDangHoc.TabIndex = 4;
             btnDSSVDangHoc.Paint += guna2ShadowPanel6_Paint;
             btnDSSVDangHoc.MouseClick += btnDSSVDangHoc_MouseClick;
@@ -2901,10 +2890,10 @@
             // lblToTalSinhVienDangHoc
             // 
             lblToTalSinhVienDangHoc.Font = new Font("Yu Gothic UI", 22F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            lblToTalSinhVienDangHoc.Location = new Point(18, 25);
+            lblToTalSinhVienDangHoc.Location = new Point(14, 20);
             lblToTalSinhVienDangHoc.Margin = new Padding(2, 0, 2, 0);
             lblToTalSinhVienDangHoc.Name = "lblToTalSinhVienDangHoc";
-            lblToTalSinhVienDangHoc.Size = new Size(198, 68);
+            lblToTalSinhVienDangHoc.Size = new Size(158, 54);
             lblToTalSinhVienDangHoc.TabIndex = 2;
             lblToTalSinhVienDangHoc.Text = "1234";
             // 
@@ -2913,10 +2902,10 @@
             label21.AutoSize = true;
             label21.Font = new Font("Segoe UI", 10F, FontStyle.Bold, GraphicsUnit.Point, 0);
             label21.ForeColor = Color.SeaGreen;
-            label21.Location = new Point(18, 111);
+            label21.Location = new Point(14, 89);
             label21.Margin = new Padding(2, 0, 2, 0);
             label21.Name = "label21";
-            label21.Size = new Size(295, 28);
+            label21.Size = new Size(245, 23);
             label21.TabIndex = 1;
             label21.Text = "Danh sách sinh viên đang học\r\n";
             label21.Click += label21_Click;
@@ -2924,9 +2913,8 @@
             // tpQuanLiTaiKhoan
             // 
             tpQuanLiTaiKhoan.Location = new Point(4, 64);
-            tpQuanLiTaiKhoan.Margin = new Padding(4);
             tpQuanLiTaiKhoan.Name = "tpQuanLiTaiKhoan";
-            tpQuanLiTaiKhoan.Size = new Size(1872, 860);
+            tpQuanLiTaiKhoan.Size = new Size(1488, 674);
             tpQuanLiTaiKhoan.TabIndex = 5;
             tpQuanLiTaiKhoan.Text = "Quản lí tài khoản";
             tpQuanLiTaiKhoan.UseVisualStyleBackColor = true;
@@ -2935,24 +2923,24 @@
             // 
             guna2CustomGradientPanel2.Controls.Add(guna2HtmlLabel2);
             guna2CustomGradientPanel2.Controls.Add(guna2HtmlLabel1);
-            guna2CustomGradientPanel2.CustomizableEdges = customizableEdges62;
+            guna2CustomGradientPanel2.CustomizableEdges = customizableEdges157;
             guna2CustomGradientPanel2.FillColor = Color.MediumTurquoise;
             guna2CustomGradientPanel2.FillColor4 = Color.LightGreen;
             guna2CustomGradientPanel2.Location = new Point(2, 2);
             guna2CustomGradientPanel2.Margin = new Padding(2);
             guna2CustomGradientPanel2.Name = "guna2CustomGradientPanel2";
-            guna2CustomGradientPanel2.ShadowDecoration.CustomizableEdges = customizableEdges63;
-            guna2CustomGradientPanel2.Size = new Size(1920, 168);
+            guna2CustomGradientPanel2.ShadowDecoration.CustomizableEdges = customizableEdges158;
+            guna2CustomGradientPanel2.Size = new Size(1536, 134);
             guna2CustomGradientPanel2.TabIndex = 0;
             // 
             // guna2HtmlLabel2
             // 
             guna2HtmlLabel2.AutoSize = false;
             guna2HtmlLabel2.BackColor = Color.Transparent;
-            guna2HtmlLabel2.Location = new Point(582, 28);
+            guna2HtmlLabel2.Location = new Point(466, 22);
             guna2HtmlLabel2.Margin = new Padding(2);
             guna2HtmlLabel2.Name = "guna2HtmlLabel2";
-            guna2HtmlLabel2.Size = new Size(726, 119);
+            guna2HtmlLabel2.Size = new Size(581, 95);
             guna2HtmlLabel2.TabIndex = 1;
             guna2HtmlLabel2.Text = "<h1 style=\"font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;font-weight: bold;\">HỆ THỐNG QUẢN LÍ HỒ SƠ SINH VIÊN</h1>\r\n";
             guna2HtmlLabel2.TextAlignment = ContentAlignment.TopCenter;
@@ -2961,10 +2949,10 @@
             // 
             guna2HtmlLabel1.AutoSize = false;
             guna2HtmlLabel1.BackColor = Color.Transparent;
-            guna2HtmlLabel1.Location = new Point(332, 50);
+            guna2HtmlLabel1.Location = new Point(266, 40);
             guna2HtmlLabel1.Margin = new Padding(2);
             guna2HtmlLabel1.Name = "guna2HtmlLabel1";
-            guna2HtmlLabel1.Size = new Size(142, 28);
+            guna2HtmlLabel1.Size = new Size(114, 22);
             guna2HtmlLabel1.TabIndex = 0;
             guna2HtmlLabel1.Text = "<h1 style=\"font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;font-weight: bold;\">HỆ THỐNG QUẢN LÍ HỒ SƠ SINH VIÊN</h1>";
             // 
@@ -2980,11 +2968,10 @@
             // 
             // MenuManagement
             // 
-            AutoScaleDimensions = new SizeF(10F, 25F);
+            AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(1924, 1050);
+            ClientSize = new Size(1549, 844);
             Controls.Add(guna2CustomGradientPanel1);
-            Margin = new Padding(4);
             Name = "MenuManagement";
             Text = "MenuManagement";
             Load += MenuManagement_Load;
@@ -3158,7 +3145,7 @@
         private ComboBox cbxFieldSearchLop;
         private Guna.UI2.WinForms.Guna2CustomGradientPanel guna2CustomGradientPanel10;
         private Guna.UI2.WinForms.Guna2ShadowPanel guna2ShadowPanel8;
-        private Label label24;
+        private Label totalSVinBaoCao;
         private Label label25;
         private Guna.UI2.WinForms.Guna2ShadowPanel btnDSSVTamVang;
         private Label lblTotalSinVienTamVang;
@@ -3222,5 +3209,24 @@
         private Guna.UI2.WinForms.Guna2HtmlLabel lblmhs;
         private Guna.UI2.WinForms.Guna2HtmlLabel lblmsv;
         private Guna.UI2.WinForms.Guna2TextBox txtmsv;
+        private CustomizableEdges customizableEdges22;
+        private CustomizableEdges customizableEdges24;
+        private CustomizableEdges customizableEdges23;
+        private CustomizableEdges customizableEdges21;
+        private CustomizableEdges customizableEdges20;
+        private CustomizableEdges customizableEdges19;
+        private CustomizableEdges customizableEdges18;
+        private CustomizableEdges customizableEdges17;
+        private CustomizableEdges customizableEdges16;
+        private CustomizableEdges customizableEdges15;
+        private CustomizableEdges customizableEdges14;
+        private CustomizableEdges customizableEdges28;
+        private CustomizableEdges customizableEdges27;
+        private CustomizableEdges customizableEdges26;
+        private CustomizableEdges customizableEdges25;
+        private CustomizableEdges customizableEdges74;
+        private CustomizableEdges customizableEdges57;
+        private CustomizableEdges customizableEdges71;
+        private CustomizableEdges customizableEdges54;
     }
 }
